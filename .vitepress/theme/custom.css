@@ -78,3 +78,22 @@
   text-align: center;
   padding: 56px 24px 72px;
 }
+
+/* Hero logo is wide (≈3.4:1), so widen the image slot beyond the default square. */
+.VPHero .image-src {
+  max-width: 280px;
+  max-height: none;
+}
+@media (min-width: 640px) {
+  .VPHero .image-src { max-width: 380px; }
+}
+@media (min-width: 960px) {
+  .VPHero .image-src { max-width: 440px; }
+}
+/* Navy wordmark needs a light plate to stay readable in dark mode. */
+.dark .VPHero .image-src {
+  background: #f7f7f5;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-sizing: content-box;
+}

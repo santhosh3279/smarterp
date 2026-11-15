@@ -21,7 +21,7 @@ export default defineConfig({
   },
 
   themeConfig: {
-    logo: '/favicon.png',
+    logo: { src: '/logo-mark.png', alt: 'Smart ERP' },
     nav: [
       { text: 'Pricing', link: '/pricing' },
       { text: 'Guide', link: '/guide/getting-started' },

@@ -6,8 +6,8 @@ hero:
   text: Wholesale billing that keeps up with your counter
   tagline: Keyboard-first sales entry, split-payment cashier desk, stock, GST, ledgers and reports — on top of ERPNext.
   image:
-    src: /favicon.png
-    alt: SSPL Billing
+    src: /logo.png
+    alt: Smart ERP logo
   actions:
     - theme: brand
       text: See pricing
