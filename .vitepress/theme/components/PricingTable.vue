@@ -25,7 +25,7 @@ defineProps({
       </div>
     </div>
     <p class="note">
-      Free with every plan: {{ freeScreens.join(', ') }}. Any single screen from a higher plan can be added on.
+      Free with every plan: {{ freeScreens.join(', ') }}. AI Chat is an add-on for any plan, and any single screen from a higher plan can be added on.
       {{ billingNote }}
     </p>
 

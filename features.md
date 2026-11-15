@@ -53,7 +53,7 @@ Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counte
 - Customer website login with their own price list, cart and checkout
 - In-store TV displays: live cards, spotlight slideshow and Mat Glider
 
-### AI Chat
+### AI Chat (add-on)
 - Ask about sales, stock, outstanding, P&L, GST and more in plain language
 - Charts, Excel export, quick buttons and saved questions
 

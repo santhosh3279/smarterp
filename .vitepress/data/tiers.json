@@ -1,5 +1,5 @@
 {
-  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change.",
+  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change. Site override: ai-chat is sold as a separate add-on (removed from enterprise, listed in addons).",
   "tiers": [
     {
       "id": "ultra-lite",
@@ -91,7 +91,6 @@
         "hrms",
         "employee",
         "essl-machines",
-        "ai-chat",
         "order-reminder"
       ]
     }
@@ -102,5 +101,8 @@
     "whatsapp-chat",
     "competitive",
     "document-print"
+  ],
+  "addons": [
+    "ai-chat"
   ]
 }

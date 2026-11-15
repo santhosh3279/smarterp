@@ -52,7 +52,7 @@ features:
     details: Send amounts to the Paytm card machine, share UPI pay links, and send bills to customers on WhatsApp.
   - icon: 🤖
     title: Ask AI Chat
-    details: Ask about sales, stock, outstanding or P&L in plain words and get tables, charts and Excel back.
+    details: Optional add-on for any plan. Ask about sales, stock, outstanding or P&L in plain words and get tables, charts and Excel back.
   - icon: 🛡️
     title: Role-based access
     details: Grant each user only the screens they need. Billers, cashiers and accounts staff see their own dashboards.

@@ -1,6 +1,6 @@
 # AI Chat
 
-**AI Chat** answers business questions in plain language, using your live ERPNext data.
+**AI Chat** answers business questions in plain language, using your live ERPNext data. It is an add-on that can be added to any plan.
 
 ## What you can ask
 

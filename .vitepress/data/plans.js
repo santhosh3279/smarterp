@@ -65,8 +65,8 @@ export const plans = [
     period: '/ year',
     highlights: [
       'Everything in Standard',
-      'AI Chat for sales, stock and ledger questions',
-      'Catalogue editor, viewer & TV Display',
+      'Online catalogue and ordering for wholesale',
+      'In-store TV Display',
       'HRMS with eSSL attendance machines',
       'Incentive earn / redeem program',
       'Order Reminder, Loading Receipt & Parcel Address',
@@ -82,6 +82,7 @@ export const freeScreens = ['Stock Check', 'WhatsApp Link & Chat', 'Competitive 
 export const extras = [
   { item: 'Implementation, data migration & setup', price: null, unit: 'one-time' }, // TODO
   { item: 'On-site staff training (per day)', price: null, unit: 'per day' }, // TODO
+  { item: 'AI Chat (add-on, any plan)', price: null, unit: 'per year' }, // TODO
   { item: 'Single screen from a higher plan (add-on)', price: null, unit: 'per screen / year' }, // TODO
   { item: 'Annual support & updates after year 1', price: null, unit: 'per year' }, // TODO
 ]
