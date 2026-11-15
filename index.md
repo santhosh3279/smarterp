@@ -20,6 +20,15 @@ hero:
       link: /contact
 
 features:
+  - icon: 🏬
+    title: Cash management by floor, shop and counter
+    details: Track cash collected on every floor, in every shop and at every counter, with day-end counts by denomination.
+  - icon: ☁️
+    title: Auto cloud backup every 6 hours
+    details: Your data is backed up to the cloud automatically every 6 hours, so a server problem never costs you a day's bills.
+  - icon: 🔠
+    title: Easy screens with big letters
+    details: Large, clear text and simple layouts that counter staff pick up on day one — easy to read even on a busy floor.
   - icon: ⌨️
     title: Bill at keyboard speed
     details: Scan or type item codes, Tab through qty and discount, save with F8. No mouse needed on the billing counter.
