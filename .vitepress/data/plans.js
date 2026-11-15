@@ -83,6 +83,21 @@ export const plans = [
 
 // `tabs` = concurrent tabs the licence allows (max_tabs in the app's licence) across all users.
 
+// AMC (annual maintenance contract) — shown under the plan cards, above Additional information.
+export const amc = {
+  price: null, // TODO: set yearly AMC price
+  unit: 'per year',
+  note: 'Keeps your Smart ERP updated and supported after the first year.',
+  services: [
+    'Software updates and bug fixes',
+    'New features released during the AMC period',
+    'Remote support during business hours',
+    'Licence renewal without reinstalling',
+    'Help with printers, Paytm machines and WhatsApp setup',
+    'Health check and backup review once a year',
+  ],
+}
+
 // Shown as its own section under the plan cards.
 export const additionalInfo = [
   { title: 'Paytm seamless integration', details: 'Card and UPI payments from Paytm are recorded on the bill automatically — no retyping amounts or references.' },
@@ -98,7 +113,7 @@ export const extras = [
   { item: 'On-site staff training (per day)', price: null, unit: 'per day' }, // TODO
   { item: 'AI Chat (add-on, any plan)', price: null, unit: 'per year' }, // TODO
   { item: 'Single screen from a higher plan (add-on)', price: null, unit: 'per screen / year' }, // TODO
-  { item: 'Annual support & updates after year 1', price: null, unit: 'per year' }, // TODO
+  { item: 'AMC — annual maintenance after year 1', price: null, unit: 'per year' }, // TODO
 ]
 
 export function formatPrice(value) {

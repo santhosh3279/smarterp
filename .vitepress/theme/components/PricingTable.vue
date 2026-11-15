@@ -1,5 +1,5 @@
 <script setup>
-import { plans, extras, billingNote, additionalInfo, formatPrice } from '../../data/plans.js'
+import { plans, extras, billingNote, additionalInfo, amc, formatPrice } from '../../data/plans.js'
 import { withBase } from 'vitepress'
 
 defineProps({
@@ -29,6 +29,17 @@ defineProps({
       AI Chat is an add-on for any plan, and any single screen from a higher plan can be added on.
       {{ billingNote }}
     </p>
+
+    <div class="amc">
+      <div class="amc-head">
+        <h3>AMC — Annual Maintenance Contract</h3>
+        <span class="amc-price">{{ formatPrice(amc.price) }}<span v-if="amc.price !== null" class="period"> {{ amc.unit }}</span></span>
+      </div>
+      <p class="amc-note">{{ amc.note }}</p>
+      <ul class="amc-services">
+        <li v-for="s in amc.services" :key="s">{{ s }}</li>
+      </ul>
+    </div>
 
     <div class="additional">
       <h3>Additional information</h3>
@@ -118,6 +129,56 @@ defineProps({
   margin: 0 0 12px;
   font-size: 14px;
   font-weight: 600;
+}
+.amc {
+  margin-top: 28px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 20px 24px;
+  background: var(--vp-c-bg-soft);
+}
+.amc-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.amc h3 {
+  margin: 0;
+  font-size: 18px;
+  border: none;
+  padding: 0;
+}
+.amc-price {
+  font-size: 20px;
+  font-weight: 700;
+}
+.amc-note {
+  margin: 6px 0 12px;
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
+.amc-services {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 6px 24px;
+  font-size: 14px;
+}
+.amc-services li {
+  position: relative;
+  padding-left: 22px;
+  line-height: 1.6;
+}
+.amc-services li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  color: var(--vp-c-brand-1);
+  font-weight: 700;
 }
 .additional {
   margin-top: 28px;
