@@ -2,11 +2,10 @@
 // modules.json groups the app's dashboard tiles for visitors (ids from LICENSE_TIERS in
 // ssplbilling/api/license_api.py); tiers.json is a copy of license_tiers from license_features.json.
 import modules from '../../data/modules.json'
-import { tiers, free, addons } from '../../data/tiers.json'
+import { tiers, addons } from '../../data/tiers.json'
 
 const tierOf = {}
 for (const t of tiers) for (const id of t.tiles) tierOf[id] = { id: t.id, label: t.label }
-for (const id of free) tierOf[id] = { id: 'free', label: 'Free' }
 for (const id of addons) tierOf[id] = { id: 'addon', label: 'Add-on' }
 
 const categories = Object.entries(modules).map(([name, items]) => ({
@@ -87,5 +86,4 @@ const categories = Object.entries(modules).map(([name, items]) => ({
 .tier-standard { color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-color: transparent; }
 .tier-enterprise { color: var(--vp-c-bg); background: var(--vp-c-brand-1); border-color: transparent; }
 .tier-addon { color: var(--vp-c-warning-1, #b45309); border-color: currentColor; }
-.tier-free { color: var(--vp-c-green-1, #16a34a); border-color: currentColor; }
 </style>

@@ -284,15 +284,5 @@
       "id": "whatsapp-chat",
       "name": "WhatsApp Chat"
     }
-  ],
-  "Included free": [
-    {
-      "id": "competitive",
-      "name": "Competitive Items"
-    },
-    {
-      "id": "document-print",
-      "name": "Document Print"
-    }
   ]
 }

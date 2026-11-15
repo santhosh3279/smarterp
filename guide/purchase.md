@@ -24,7 +24,7 @@ Update selling or buying rates for many items at once — useful after a supplie
 
 ## Competitive Items
 
-Group items that compete on price into a **Competitive Item** with its own price list percentages. When the item's purchase rate changes, Price List Update applies those percentages ahead of the supplier's own percentages. Competitive Items is free with every plan.
+Group items that compete on price into a **Competitive Item** with its own price list percentages. When the item's purchase rate changes, Price List Update applies those percentages ahead of the supplier's own percentages.
 
 ## Order Reminder
 

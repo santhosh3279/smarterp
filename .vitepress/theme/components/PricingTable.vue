@@ -1,5 +1,5 @@
 <script setup>
-import { plans, extras, billingNote, freeScreens, additionalInfo, formatPrice } from '../../data/plans.js'
+import { plans, extras, billingNote, additionalInfo, formatPrice } from '../../data/plans.js'
 import { withBase } from 'vitepress'
 
 defineProps({
@@ -26,7 +26,7 @@ defineProps({
       </div>
     </div>
     <p class="note">
-      Free with every plan: {{ freeScreens.join(', ') }}. AI Chat is an add-on for any plan, and any single screen from a higher plan can be added on.
+      AI Chat is an add-on for any plan, and any single screen from a higher plan can be added on.
       {{ billingNote }}
     </p>
 

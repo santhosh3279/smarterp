@@ -14,7 +14,7 @@ From the print window a bill can go straight to the customer on WhatsApp (Enterp
 
 ## Document Print
 
-**Document Print** prints an uploaded PDF or image — for example a photo received on WhatsApp — on any of your PDF printers, with a choice of all pages, one page or a page range. It is free with every plan.
+**Document Print** prints an uploaded PDF or image — for example a photo received on WhatsApp — on any of your PDF printers, with a choice of all pages, one page or a page range.
 
 ## Printing a bill
 

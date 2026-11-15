@@ -91,8 +91,6 @@ export const additionalInfo = [
   { title: 'WhatsApp integration', details: 'Send bills, ledgers and pay links on WhatsApp, and chat with customers from Smart ERP. Included in Enterprise.' },
 ]
 
-// Free with every plan. (The app also leaves Stock Check and WhatsApp ungated; the site sells them in Enterprise.)
-export const freeScreens = ['Competitive Items', 'Document Print']
 
 // One-time and optional charges shown under the plan cards.
 export const extras = [
