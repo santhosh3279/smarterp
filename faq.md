@@ -6,7 +6,7 @@ title: FAQ
 
 ## Do I need ERPNext?
 
-Yes. SSPL Billing runs on Frappe / ERPNext v16. If you don't run ERPNext yet, we install and configure it as part of implementation.
+Yes. Smart ERP runs on Frappe / ERPNext v16. If you don't run ERPNext yet, we install and configure it as part of implementation.
 
 ## Can it run on my own server?
 

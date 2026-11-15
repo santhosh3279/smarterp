@@ -1,16 +1,16 @@
 # Getting started
 
-SSPL Billing is a fast billing and back-office screen set that runs in your web browser on top of ERPNext. This guide walks through the daily flow for each role.
+Smart ERP is a fast billing and back-office screen set that runs in your web browser on top of ERPNext. This guide walks through the daily flow for each role.
 
 ## What you need
 
 - A modern browser — Chrome or Edge recommended
-- The address of your SSPL Billing site, given by your administrator
+- The address of your Smart ERP site, given by your administrator
 - A user name and password
 
 ## Logging in
 
-1. Open your SSPL Billing address in the browser.
+1. Open your Smart ERP address in the browser.
 2. Enter your user name (usually your email) and password.
 3. Press **Enter**. You land on the **Dashboard**.
 

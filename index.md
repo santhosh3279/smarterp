@@ -2,7 +2,7 @@
 layout: home
 
 hero:
-  name: SSPL Billing
+  name: Smart ERP
   text: Wholesale billing that keeps up with your counter
   tagline: Keyboard-first sales entry, split-payment cashier desk, stock, GST, ledgers and reports — on top of ERPNext.
   image:

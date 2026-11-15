@@ -6,7 +6,7 @@ const base = process.env.SITE_BASE || '/'
 export default defineConfig({
   base,
   lang: 'en-IN',
-  title: 'SSPL Billing',
+  title: 'Smart ERP',
   description: 'Fast wholesale billing and ERP front-end built on Frappe / ERPNext',
   cleanUrls: true,
   srcExclude: ['README.md'],
@@ -71,7 +71,7 @@ export default defineConfig({
     search: { provider: 'local' },
     outline: [2, 3],
     footer: {
-      message: 'SSPL Billing — built on Frappe / ERPNext v16',
+      message: 'Smart ERP — built on Frappe / ERPNext v16',
       copyright: `© ${new Date().getFullYear()} Sundaram and Sons Private Ltd.`,
     },
   },

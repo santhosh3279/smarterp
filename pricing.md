@@ -19,7 +19,7 @@ One licence per company, renewed yearly. Every plan includes software updates an
 
 ## Choosing modules
 
-Each screen in SSPL Billing is a licensable feature. If a plan is close but not exact, we can add or remove individual modules — see the full list on the [Features](./features) page.
+Each screen in Smart ERP is a licensable feature. If a plan is close but not exact, we can add or remove individual modules — see the full list on the [Features](./features) page.
 
 ## Questions about rates?
 

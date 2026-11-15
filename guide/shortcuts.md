@@ -1,6 +1,6 @@
 # Keyboard shortcuts
 
-SSPL Billing is designed to be used without a mouse. Press **Shift+F1** on any billing screen to see the shortcuts for that screen.
+Smart ERP is designed to be used without a mouse. Press **Shift+F1** on any billing screen to see the shortcuts for that screen.
 
 ## Bill actions
 

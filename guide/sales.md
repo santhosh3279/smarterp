@@ -1,6 +1,6 @@
 # Sales & billing
 
-Billing in SSPL Billing is done in **two steps**: the biller prepares the bill as a draft, and the cashier collects payment and submits it. This keeps the billing counter moving while payment is handled separately.
+Billing in Smart ERP is done in **two steps**: the biller prepares the bill as a draft, and the cashier collects payment and submits it. This keeps the billing counter moving while payment is handled separately.
 
 ```
 Biller: Sales Invoice  ──save draft──▶  Cashier Desk  ──collect & submit──▶  Printed bill

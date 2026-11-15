@@ -1,4 +1,4 @@
-# SSPL Billing — product website
+# Smart ERP — product website
 
 Marketing + user-guide site built with [VitePress](https://vitepress.dev). Standalone project,
 separate from the ssplbilling Frappe app.
