@@ -61,6 +61,7 @@ WhatsApp is part of the Enterprise plan.
 
 ### GST & compliance
 - GSTIN validation on Sales and Purchase Invoices
+- E-Invoicing (IRN and signed QR on the invoice)
 - E-Way Bill generation
 
 ### Hosting

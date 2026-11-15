@@ -43,7 +43,7 @@ features:
     details: Stock updates as bills are saved. Store transfer, repack, landed cost and physical stock reconciliation built in.
   - icon: 🧾
     title: GST ready
-    details: GSTIN validation on every party and invoice, and E-Way Bill generation from the invoice.
+    details: GSTIN validation on every party and invoice, E-Invoicing and E-Way Bill generation from the invoice.
   - icon: 📊
     title: Reports owners actually read
     details: Daily report, store-wise sales, fast movers, stock aging, outstanding customers and cash flow.
