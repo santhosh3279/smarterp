@@ -10,7 +10,7 @@ Administrators can map each document type to a specific printer and format — f
 
 ## Sending bills on WhatsApp and email
 
-From the print window a bill can go straight to the customer on WhatsApp, or by email when an outgoing email account is set up. See [WhatsApp & email](./whatsapp).
+From the print window a bill can go straight to the customer on WhatsApp (Enterprise plan), or by email when an outgoing email account is set up. See [WhatsApp & email](./whatsapp).
 
 ## Document Print
 

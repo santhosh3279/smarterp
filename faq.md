@@ -34,7 +34,7 @@ Yes. Additional modules are unlocked by updating the licence — no reinstall, a
 
 ## Can I send bills on WhatsApp?
 
-Yes. Smart ERP links to your WhatsApp business number through a WhatsApp gateway. Bills go out from the print window, and staff can chat with customers from the WhatsApp Chat screen. See [WhatsApp & email](./guide/whatsapp).
+Yes, on the Enterprise plan. Smart ERP links to your WhatsApp business number through a WhatsApp gateway. Bills go out from the print window, and staff can chat with customers from the WhatsApp Chat screen. See [WhatsApp & email](./guide/whatsapp).
 
 ## Does it work with Paytm card machines?
 
@@ -42,7 +42,7 @@ Yes. The cashier sends the UPI or card amount straight to the counter's Paytm ma
 
 ## Can I bill from a phone?
 
-Yes. Mobile Bill and Cashier Mobile are built for phones, with camera barcode scanning. See [POS & phone billing](./guide/pos-mobile).
+Yes. Mobile Bill (Enterprise) and Cashier Mobile are built for phones, with camera barcode scanning. See [POS & phone billing](./guide/pos-mobile).
 
 ## How is pricing calculated?
 

@@ -2,7 +2,7 @@
 
 ## Linking WhatsApp
 
-Smart ERP connects to your WhatsApp business number through a WhatsApp gateway. On **WhatsApp Link**, scan the QR from WhatsApp on the business phone to link a session. Each session can be shared by several users. WhatsApp Link and WhatsApp Chat are free with every plan.
+Smart ERP connects to your WhatsApp business number through a WhatsApp gateway. On **WhatsApp Link**, scan the QR from WhatsApp on the business phone to link a session. Each session can be shared by several users. WhatsApp Link and WhatsApp Chat are part of the Enterprise plan.
 
 ## Sending bills
 

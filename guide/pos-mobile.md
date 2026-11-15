@@ -25,7 +25,7 @@ Opening Smart ERP on a phone lands on the **mobile dashboard**, with the screens
 
 ## Mobile Bill
 
-**Mobile Bill** is billing for salespeople on the shop floor.
+**Mobile Bill** is billing for salespeople on the shop floor. It is part of the Enterprise plan.
 
 - Scan barcodes with the phone's back camera, or type with the on-screen keyboard.
 - Enter quantity and rate on the on-screen keypad. Pick a UOM for items sold in several units, and a batch for batch-tracked items.
@@ -41,7 +41,7 @@ You are warned before leaving a new or modified bill without saving.
 
 ## Stock Check
 
-**Stock Check** looks up an item's stock and selling price by scanning or typing. It is free with every plan.
+**Stock Check** looks up an item's stock and selling price by scanning or typing. It is part of the Enterprise plan.
 
 ## Item Barcodes
 

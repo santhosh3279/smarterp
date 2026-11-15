@@ -8,7 +8,7 @@ Each cashier is assigned their own Paytm machine.
 
 - **Card or UPI on the machine** — the amount in the Card or UPI box is sent to the cashier's machine. When the customer pays, the amount and reference are filled in and locked.
 - **UPI QR on the machine** — show a UPI QR for the bill amount on the cashier's Paytm machine.
-- **Pay link on WhatsApp** — send the customer a QR picture or a tappable pay link on WhatsApp, for customers who are not at the counter.
+- **Pay link on WhatsApp** (Enterprise) — send the customer a QR picture or a tappable pay link on WhatsApp, for customers who are not at the counter.
 
 Closing a request that is still waiting moves it to the **UPI queue**, so the cashier can serve the next customer and come back. The bill is settled when the payment arrives.
 

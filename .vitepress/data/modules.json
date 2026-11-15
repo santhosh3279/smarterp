@@ -141,6 +141,10 @@
   ],
   "Inventory & Stock": [
     {
+      "id": "stock-check",
+      "name": "Stock Check (mobile)"
+    },
+    {
       "id": "stock-ledger",
       "name": "Stock Ledger"
     },
@@ -271,11 +275,7 @@
       "name": "Incentive Redeem"
     }
   ],
-  "Included free": [
-    {
-      "id": "stock-check",
-      "name": "Stock Check (mobile)"
-    },
+  "WhatsApp": [
     {
       "id": "whatsapp-link",
       "name": "WhatsApp Link"
@@ -283,7 +283,9 @@
     {
       "id": "whatsapp-chat",
       "name": "WhatsApp Chat"
-    },
+    }
+  ],
+  "Included free": [
     {
       "id": "competitive",
       "name": "Competitive Items"

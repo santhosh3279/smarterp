@@ -18,7 +18,7 @@ export const plans = [
     price: null, // TODO: set yearly price, e.g. 15000
     period: '/ year',
     highlights: [
-      'Sales Invoice, POS Billing & Mobile Bill',
+      'Sales Invoice & POS Billing',
       'Cashier Desk on desktop and phone',
       'Payment Receipt & Customer Ledger',
       'Cash Box Entry & Daily Report',
@@ -69,6 +69,8 @@ export const plans = [
     period: '/ year',
     highlights: [
       'Everything in Standard',
+      'Mobile Bill and Stock Check on phones',
+      'WhatsApp integration: bills, pay links and chat',
       'Online catalogue and ordering for wholesale',
       'In-store TV Display',
       'HRMS with eSSL attendance machines',
@@ -86,11 +88,11 @@ export const additionalInfo = [
   { title: 'Paytm seamless integration', details: 'Card and UPI payments from Paytm are recorded on the bill automatically — no retyping amounts or references.' },
   { title: 'QR straight to the customer through the swiping machine', details: 'Send the bill amount to the Paytm card machine, which shows the UPI QR to the customer.' },
   { title: 'Bank integration', details: 'Import bank statements, match them to the ledger and post the missing entries.' },
-  { title: 'WhatsApp integration', details: 'Send bills, ledgers and pay links on WhatsApp, and chat with customers from Smart ERP.' },
+  { title: 'WhatsApp integration', details: 'Send bills, ledgers and pay links on WhatsApp, and chat with customers from Smart ERP. Included in Enterprise.' },
 ]
 
-// Free with every plan — never licence gated in the app.
-export const freeScreens = ['Stock Check', 'WhatsApp Link & Chat', 'Competitive Items', 'Document Print']
+// Free with every plan. (The app also leaves Stock Check and WhatsApp ungated; the site sells them in Enterprise.)
+export const freeScreens = ['Competitive Items', 'Document Print']
 
 // One-time and optional charges shown under the plan cards.
 export const extras = [

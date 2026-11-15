@@ -13,7 +13,7 @@ Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counte
 ### Sales & billing
 - **Sales Entry** — keyboard-driven draft invoice entry with barcode scanning, batch picker and live offer hints
 - **POS Billing** — bill and collect payment on one screen
-- **Mobile Bill** — phone billing with camera barcode scan and on-screen keypad
+- **Mobile Bill** (Enterprise) — phone billing with camera barcode scan and on-screen keypad
 - **Cashier Desk & Cashier Mobile** — collect payment across multiple modes and submit, at the counter or on a phone
 - **Single Entry** — one-shot billing for smaller counters
 - **Quotation & Sales Order** — capture orders ahead of invoicing; turn a sales order into a draft bill in one click
@@ -43,6 +43,8 @@ Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counte
 - Cheque Register, Unreconciled Entries and Payment Reconciliation
 
 ### WhatsApp & email
+WhatsApp is part of the Enterprise plan.
+
 - Send bills and ledgers on WhatsApp from the print window
 - WhatsApp Chat with customers on the business number
 - Daily sales summary on WhatsApp

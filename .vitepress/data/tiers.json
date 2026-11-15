@@ -1,12 +1,11 @@
 {
-  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change. Site override: ai-chat is sold as a separate add-on (removed from enterprise, listed in addons).",
+  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change. Site override: ai-chat is sold as a separate add-on (removed from enterprise, listed in addons). Site override: mobile-bill, stock-check, whatsapp-link and whatsapp-chat are sold in Enterprise (removed from ultra-lite / free).",
   "tiers": [
     {
       "id": "ultra-lite",
       "label": "Ultra Lite",
       "tiles": [
         "sales",
-        "mobile-bill",
         "cashier",
         "cashier-mobile",
         "pos",
@@ -91,14 +90,15 @@
         "hrms",
         "employee",
         "essl-machines",
-        "order-reminder"
+        "order-reminder",
+        "mobile-bill",
+        "stock-check",
+        "whatsapp-link",
+        "whatsapp-chat"
       ]
     }
   ],
   "free": [
-    "stock-check",
-    "whatsapp-link",
-    "whatsapp-chat",
     "competitive",
     "document-print"
   ],
