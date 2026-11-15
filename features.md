@@ -61,6 +61,10 @@ Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counte
 - GSTIN validation on Sales and Purchase Invoices
 - E-Way Bill generation
 
+### Hosting
+- **On your own premises** — runs on your own server without a support contract, so there is no ongoing overhead cost
+- **VPS hosting** — we host it on a VPS on a monthly plan: no servers to look after and no upfront hardware cost
+
 ### Real-time
 - Bill panels and ledger balances refresh live across all open screens
 - Items and customers cached in the browser for instant search
