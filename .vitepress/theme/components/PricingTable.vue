@@ -36,9 +36,20 @@ defineProps({
         <span class="amc-price">{{ formatPrice(amc.price) }}<span v-if="amc.price !== null" class="period"> {{ amc.unit }}</span></span>
       </div>
       <p class="amc-note">{{ amc.note }}</p>
-      <ul class="amc-services">
-        <li v-for="s in amc.services" :key="s">{{ s }}</li>
-      </ul>
+      <div class="amc-lists">
+        <div>
+          <h4>Included</h4>
+          <ul class="amc-services">
+            <li v-for="s in amc.services" :key="s">{{ s }}</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Not included</h4>
+          <ul class="amc-services amc-excluded">
+            <li v-for="s in amc.notIncluded" :key="s">{{ s }}</li>
+          </ul>
+        </div>
+      </div>
     </div>
 
     <div class="additional">
@@ -159,13 +170,20 @@ defineProps({
   font-size: 14px;
   color: var(--vp-c-text-2);
 }
+.amc-lists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px 32px;
+}
+.amc-lists h4 {
+  margin: 0 0 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
 .amc-services {
   list-style: none;
   padding: 0;
   margin: 0;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 6px 24px;
   font-size: 14px;
 }
 .amc-services li {
@@ -179,6 +197,10 @@ defineProps({
   left: 0;
   color: var(--vp-c-brand-1);
   font-weight: 700;
+}
+.amc-excluded li::before {
+  content: '✕';
+  color: var(--vp-c-text-3);
 }
 .additional {
   margin-top: 28px;

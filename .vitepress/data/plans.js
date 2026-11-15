@@ -96,6 +96,14 @@ export const amc = {
     'Help with printers, Paytm machines and WhatsApp setup',
     'Health check and backup review once a year',
   ],
+  notIncluded: [
+    'On-site visits (charged per visit)',
+    'New customisations, reports or print formats',
+    'Hardware: servers, printers, scanners, card machines',
+    'Data entry and data migration',
+    'Third-party fees: Paytm, WhatsApp gateway, SMS, VPS, AI subscriptions',
+    'Fixes for issues caused by changes made outside Smart ERP',
+  ],
 }
 
 // Shown as its own section under the plan cards.
