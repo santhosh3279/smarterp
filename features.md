@@ -4,7 +4,7 @@ title: Features
 
 # Features
 
-Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counters. Every screen is grouped into a module below; your licence decides which modules each company can use, and user access decides who sees which screen.
+Smart ERP is a fast front-end for ERPNext, built for busy billing counters. Every screen is grouped into a module below; your licence decides which modules each company can use, and user access decides who sees which screen.
 
 <ModuleGrid />
 

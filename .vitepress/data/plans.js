@@ -45,7 +45,7 @@ export const plans = [
   {
     id: 'standard',
     name: 'Standard',
-    tagline: 'Wholesale traders with stores and books',
+    tagline: 'Traders with stores and books',
     tabs: 10,
     price: null, // TODO: set yearly price
     period: '/ year',
