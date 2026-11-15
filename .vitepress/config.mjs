@@ -7,7 +7,7 @@ export default defineConfig({
   base,
   lang: 'en-IN',
   title: 'Smart ERP',
-  description: 'Fast wholesale billing and ERP front-end built on Frappe / ERPNext',
+  description: 'Fast billing and ERP front-end built on Frappe / ERPNext',
   cleanUrls: true,
   srcExclude: ['README.md'],
   lastUpdated: true,
