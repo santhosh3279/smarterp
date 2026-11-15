@@ -33,7 +33,7 @@ defineProps({
     <div class="amc">
       <div class="amc-head">
         <h3>AMC — Annual Maintenance Contract</h3>
-        <span class="amc-price">{{ formatPrice(amc.price) }}<span v-if="amc.price !== null" class="period"> {{ amc.unit }}</span></span>
+        <span class="amc-price">{{ amc.priceText || formatPrice(amc.price) }}<span class="period"> {{ amc.unit }}</span></span>
       </div>
       <p class="amc-note">{{ amc.note }}</p>
       <div class="amc-lists">
@@ -69,7 +69,7 @@ defineProps({
       <tbody>
         <tr v-for="e in extras" :key="e.item">
           <td>{{ e.item }}</td>
-          <td>{{ formatPrice(e.price) }}</td>
+          <td>{{ e.priceText || formatPrice(e.price) }}</td>
           <td>{{ e.unit }}</td>
         </tr>
       </tbody>

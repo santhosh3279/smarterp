@@ -85,7 +85,10 @@ export const plans = [
 
 // AMC (annual maintenance contract) — shown under the plan cards, above Additional information.
 export const amc = {
-  price: null, // TODO: set yearly AMC price
+  // AMC = 15% of the implementation cost, per year (from year 2).
+  rate: 0.15,
+  priceText: '15% of implementation cost',
+  price: null,
   unit: 'per year',
   note: 'Keeps your Smart ERP updated and supported after the first year.',
   services: [
@@ -121,7 +124,7 @@ export const extras = [
   { item: 'On-site staff training (per day)', price: null, unit: 'per day' }, // TODO
   { item: 'AI Chat (add-on, any plan)', price: null, unit: 'per year' }, // TODO
   { item: 'Single screen from a higher plan (add-on)', price: null, unit: 'per screen / year' }, // TODO
-  { item: 'AMC — annual maintenance after year 1', price: null, unit: 'per year' }, // TODO
+  { item: 'AMC — annual maintenance after year 1', priceText: '15% of implementation cost', unit: 'per year' },
 ]
 
 export function formatPrice(value) {
