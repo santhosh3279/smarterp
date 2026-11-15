@@ -271,16 +271,6 @@
       "name": "Incentive Redeem"
     }
   ],
-  "Settings": [
-    {
-      "id": "ssplbillingsettings",
-      "name": "Settings"
-    },
-    {
-      "id": "naming-settings",
-      "name": "Naming Settings"
-    }
-  ],
   "Included free": [
     {
       "id": "stock-check",
