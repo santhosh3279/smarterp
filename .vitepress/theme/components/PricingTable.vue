@@ -58,9 +58,15 @@ defineProps({
 <style scoped>
 .plans {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: 1fr;
   gap: 20px;
   margin-top: 16px;
+}
+@media (min-width: 640px) {
+  .plans { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 1100px) {
+  .plans { grid-template-columns: repeat(4, 1fr); }
 }
 .plan {
   position: relative;

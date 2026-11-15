@@ -1,6 +1,7 @@
 ---
 title: Pricing
 aside: false
+pageClass: pricing-page
 ---
 
 # Pricing

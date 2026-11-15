@@ -97,3 +97,10 @@
   padding: 16px 20px;
   box-sizing: content-box;
 }
+
+/* Pricing page: widen the content column so the four plan cards fit in one row. */
+.pricing-page .VPDoc .container,
+.pricing-page .VPDoc .content,
+.pricing-page .VPDoc .content-container {
+  max-width: 1152px !important;
+}
