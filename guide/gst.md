@@ -10,4 +10,4 @@ Generate an E-Way Bill from a submitted invoice for goods movement. Vehicle and 
 
 ## GST in reports
 
-Sales and purchase GST figures for return filing come from ERPNext's GST reports. AI Chat can also answer GST questions — see [AI Chat](./ai-chat).
+AI Chat answers GST questions for any period — see [AI Chat](./ai-chat).

@@ -18,6 +18,6 @@ Set special rates for individual customers. These are applied automatically when
 
 Rules apply automatically while billing. ERPNext pricing rules can be synced into the same rule set.
 
-## Offer Display
+## Offers in catalogues and on TV
 
-Publish current offers and schemes to a customer-facing page — for example a screen at the shop entrance or a link shared on WhatsApp.
+Items with an active discount rule show their offer in the Catalogue Viewer and on in-store TV screens — see [Catalogue & TV Display](./catalogue).

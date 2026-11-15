@@ -7,10 +7,10 @@ Smart ERP works with Paytm card machines and Paytm UPI, so digital payments are 
 Each cashier is assigned their own Paytm machine.
 
 - **Card or UPI on the machine** — the amount in the Card or UPI box is sent to the cashier's machine. When the customer pays, the amount and reference are filled in and locked.
-- **UPI QR on screen** — show a dynamic UPI QR for the bill amount.
+- **UPI QR on the machine** — show a UPI QR for the bill amount on the cashier's Paytm machine.
 - **Pay link on WhatsApp** — send the customer a QR picture or a tappable pay link on WhatsApp, for customers who are not at the counter.
 
-Requests still waiting for payment sit in the **UPI queue**, so the cashier can move on to the next bill and come back. **Stop Waiting** cancels a pending request on the machine.
+Closing a request that is still waiting moves it to the **UPI queue**, so the cashier can serve the next customer and come back. The bill is settled when the payment arrives.
 
 ::: tip No double payment
 A bill cannot be settled twice from two open tabs, and you are warned before posting a UPI or card amount that was never sent to the machine or the phone.

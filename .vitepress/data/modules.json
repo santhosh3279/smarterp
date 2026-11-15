@@ -271,18 +271,10 @@
       "name": "Incentive Redeem"
     }
   ],
-  "Settings & Templates": [
+  "Settings": [
     {
       "id": "ssplbillingsettings",
       "name": "Settings"
-    },
-    {
-      "id": "invoice-template",
-      "name": "Invoice Templates"
-    },
-    {
-      "id": "stock-template",
-      "name": "Stock Templates"
     },
     {
       "id": "naming-settings",

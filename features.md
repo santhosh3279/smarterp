@@ -21,7 +21,7 @@ Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counte
 
 ### Payments
 - **Paytm card machines** — send UPI or card amounts straight to the counter's machine; amount and reference are filled in when paid
-- **UPI QR and pay links** — on-screen dynamic QR, or a pay link sent to the customer's WhatsApp
+- **UPI QR and pay links** — a UPI QR on the Paytm machine, or a QR / pay link sent to the customer's WhatsApp
 - **Paytm Receipt & Unknown Payments** — collect dues against the ledger, and book payments that arrived outside Smart ERP
 - **Bank Statement import** — upload Excel or PDF statements, match to the ledger and post what is missing
 
