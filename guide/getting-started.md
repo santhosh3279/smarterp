@@ -24,10 +24,10 @@ On the first login of the day the Dashboard downloads items and customers into t
 
 | Role | Main screens |
 |---|---|
-| **Biller** | Sales Invoice, Quotation, Sales Order, Customer Enquiry |
-| **Cashier** | Cashier Desk, Cashier Management, Payment Receipt |
+| **Biller** | Sales Invoice, POS Billing, Mobile Bill, Quotation, Sales Order, Customer Enquiry |
+| **Cashier** | Cashier Desk, Cashier Mobile, Cashier Management, Payment Receipt, Paytm Receipt |
 | **Purchase / store** | Purchase Invoice, Purchase Desk, Store Transfer, Repack, Stock Reconciliation |
-| **Accounts** | Ledgers, Journal / Contra, Cheque Register, GST Ledger, Reports |
+| **Accounts** | Ledgers, Journal / Contra, Cheque Register, Bank Statement, Reports, AI Chat |
 | **Administrator** | User access, Billing Settings, Naming Settings, HRMS |
 
 Your administrator decides exactly which screens you see — see [Users, access & settings](./admin).

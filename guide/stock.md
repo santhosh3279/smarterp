@@ -26,6 +26,12 @@ Stock is updated automatically by sales and purchase bills. The screens below ha
 2. Add items and the number of labels for each.
 3. Print to the label printer.
 
+## Items, variants and batches
+
+- **Variants** — mark an item as a template with attributes (size, colour) and create or link its variants from the item window. Templates are hidden from billing search; only variants are billed.
+- **Batches** — enable batch tracking on the item's Batch tab. Purchase Invoice picks or creates the batch; Store Transfer, Stock Reconciliation and billing show a batch column.
+- **Item Barcodes** — on a phone, scan to add barcodes and UOM conversions to an existing item.
+
 ## Related reports
 
 Stock Status, Stock Aging, Fast Moving Items and Material Transfer — see [Reports](./reports).

@@ -6,15 +6,17 @@ The Dashboard is the home screen after login. It shows a tile for every screen y
 
 | Bucket | Contains |
 |---|---|
-| **Sales** | Sales Invoice, Quotation, Sales Order, Cashier Desk, Cashier Management, Cancellation, Modify Submitted |
+| **Sale** | Sales Invoice, POS Billing, Quotation, Sales Order, Cashier Desk, Cashier Management, Cancellation, Modify Submitted |
 | **Purchase** | Purchase Invoice, Purchase Order, Purchase Desk |
 | **Stock** | Stock Reconciliation, Store Transfer, Repack, Landed Cost Voucher, Stock Check |
-| **Accounts** | Cash Box Entry, Single Entry, Payment Receipt, Unreconciled Entries, Payment Reconciliation, Journal Contra |
-| **Ledger View** | Customer Ledger, General Ledger, GST Ledger |
-| **SSPL Special** | Catalogue, Offer Display, Incentives, Barcode Print, Loading Receipt, Parcel Address |
+| **Accounts** | Cash Box Entry, Single Entry, Payment Receipt, Paytm Receipt, Bank Statement, Unreconciled Entries, Payment Reconciliation, Journal Contra, Cheque Register, Outstanding, Chart of Accounts |
+| **Ledger View** | Stock, Customer Ledger, General Ledger, Incentive Ledger |
+| **SSPL Special** | Catalogue Editor, Catalogue Viewer, TV Display, Discount Rules, Print Barcodes, Loading Receipt, Parcel Address, HRMS, AI Chat, Order Reminder, WhatsApp, Competitive Items, Document Print |
 | **Report** | Daily Report, Store Sales, Stock Status, Stock Aging, Outstanding Customers and more |
 
 A tile you don't see is either not in your company's licence or not granted to your user.
+
+On a phone, the Dashboard opens the **mobile dashboard** instead, with Mobile Bill, Cashier Mobile, Stock Check and Item Barcodes — see [POS & phone billing](./pos-mobile).
 
 ## Opening a screen
 

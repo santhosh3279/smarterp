@@ -13,7 +13,8 @@ separate from the ssplbilling Frappe app.
 | Contact details (**placeholders**) | `contact.md` |
 | User guide | `guide/*.md` |
 | Nav / sidebar | `.vitepress/config.mjs` |
-| Module list | `.vitepress/data/modules.json` — copy of `apps/ssplbilling/licensing_features_by_category.json`; re-copy after adding a page |
+| Module list | `.vitepress/data/modules.json` — dashboard tiles grouped for visitors; ids must match `LICENSE_TIERS` in `apps/ssplbilling/ssplbilling/api/license_api.py` |
+| Plan per screen | `.vitepress/data/tiers.json` — copy of `license_tiers` from `apps/ssplbilling/license_features.json`; re-copy when tiers change |
 
 ## Commands
 

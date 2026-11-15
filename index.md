@@ -24,8 +24,8 @@ features:
     title: Bill at keyboard speed
     details: Scan or type item codes, Tab through qty and discount, save with F8. No mouse needed on the billing counter.
   - icon: 💳
-    title: Two-step billing
-    details: Billers save drafts, the cashier collects payment split across cash, UPI, card and cheque, then submits.
+    title: Two-step or one-screen billing
+    details: Billers save drafts and the cashier collects split payments — or bill and collect on one POS Billing screen.
   - icon: ⚡
     title: Instant search, even offline
     details: Items and customers are cached in the browser, so search returns in milliseconds on busy counters.
@@ -34,7 +34,7 @@ features:
     details: Stock updates as bills are saved. Store transfer, repack, landed cost and physical stock reconciliation built in.
   - icon: 🧾
     title: GST ready
-    details: GSTIN validation, GST ledger for return filing and E-Way Bill generation from the invoice.
+    details: GSTIN validation on every party and invoice, and E-Way Bill generation from the invoice.
   - icon: 📊
     title: Reports owners actually read
     details: Daily report, store-wise sales, fast movers, stock aging, outstanding customers and cash flow.
@@ -44,6 +44,15 @@ features:
   - icon: 🔴
     title: Live across counters
     details: Bill panels and ledger balances update in real time on every screen when an invoice is saved or submitted.
+  - icon: 📱
+    title: Bill from a phone
+    details: Mobile Bill with camera barcode scanning, Cashier Mobile and Stock Check for the shop floor.
+  - icon: 💬
+    title: Paytm and WhatsApp built in
+    details: Send amounts to the Paytm card machine, share UPI pay links, and send bills to customers on WhatsApp.
+  - icon: 🤖
+    title: Ask AI Chat
+    details: Ask about sales, stock, outstanding or P&L in plain words and get tables, charts and Excel back.
   - icon: 🛡️
     title: Role-based access
     details: Grant each user only the screens they need. Billers, cashiers and accounts staff see their own dashboards.
@@ -53,7 +62,7 @@ features:
 
 ## Plans & rates
 
-<p class="lead">One licence per company. Pick the modules you need today and upgrade any time.</p>
+<p class="lead">One licence per company. Four plans, each including the one before — upgrade any time.</p>
 
 <PricingTable />
 

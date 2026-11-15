@@ -1,5 +1,5 @@
 <script setup>
-import { plans, extras, billingNote, formatPrice } from '../../data/plans.js'
+import { plans, extras, billingNote, freeScreens, formatPrice } from '../../data/plans.js'
 import { withBase } from 'vitepress'
 
 defineProps({
@@ -18,17 +18,16 @@ defineProps({
           <span class="amount">{{ formatPrice(plan.price) }}</span>
           <span v-if="plan.price !== null" class="period">{{ plan.period }}</span>
         </div>
-        <ul class="limits">
-          <li>{{ plan.users }}</li>
-          <li>{{ plan.stores }}</li>
-        </ul>
         <ul class="highlights">
           <li v-for="h in plan.highlights" :key="h">{{ h }}</li>
         </ul>
         <a class="cta" :href="withBase('/contact')">{{ plan.cta }}</a>
       </div>
     </div>
-    <p class="note">{{ billingNote }}</p>
+    <p class="note">
+      Free with every plan: {{ freeScreens.join(', ') }}. Any single screen from a higher plan can be added on.
+      {{ billingNote }}
+    </p>
 
     <table v-if="showExtras" class="extras">
       <thead>
@@ -48,7 +47,7 @@ defineProps({
 <style scoped>
 .plans {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 20px;
   margin-top: 16px;
 }
@@ -98,16 +97,11 @@ defineProps({
   color: var(--vp-c-text-2);
   margin-left: 4px;
 }
-.limits,
 .highlights {
   list-style: none;
   padding: 0;
   margin: 0 0 12px;
   font-size: 14px;
-}
-.limits li {
-  font-weight: 600;
-  line-height: 1.8;
 }
 .highlights {
   flex: 1;

@@ -7,76 +7,83 @@
 export const currency = '₹'
 export const billingNote = 'Prices exclude GST. Billed per company, per year.'
 
+// Plans mirror the licence tiers in the app (LICENSE_TIERS in ssplbilling/api/license_api.py).
+// Tiers are cumulative: each plan includes every screen of the plans before it.
 export const plans = [
   {
-    id: 'starter',
-    name: 'Starter',
-    tagline: 'Single counter shops getting off paper',
+    id: 'ultra-lite',
+    name: 'Ultra Lite',
+    tagline: 'One counter getting off paper',
     price: null, // TODO: set yearly price, e.g. 15000
     period: '/ year',
-    users: 'Up to 3 users',
-    stores: '1 store / warehouse',
-    modules: ['Sales & Customers', 'Cashier & Financials'],
     highlights: [
-      'Keyboard-first Sales Entry',
-      'Cashier Desk with split payments',
-      'Customer ledger & payment receipts',
-      'Barcode billing & label printing',
-      'Daily report',
+      'Sales Invoice, POS Billing & Mobile Bill',
+      'Cashier Desk on desktop and phone',
+      'Payment Receipt & Customer Ledger',
+      'Cash Box Entry & Daily Report',
+      'Invoice and stock print templates',
     ],
     cta: 'Talk to us',
   },
   {
-    id: 'business',
-    name: 'Business',
-    tagline: 'Wholesale traders with stock and purchase',
+    id: 'lite',
+    name: 'Lite',
+    tagline: 'Shops that buy, label and report',
     price: null, // TODO: set yearly price
     period: '/ year',
-    users: 'Up to 10 users',
-    stores: 'Up to 3 stores',
-    featured: true,
-    modules: [
-      'Sales & Customers',
-      'Cashier & Financials',
-      'Purchase & Suppliers',
-      'Inventory & Stock',
-      'Tax & Reporting',
-    ],
     highlights: [
-      'Everything in Starter',
-      'Purchase invoices, orders & landed cost',
-      'Store transfer, repack & stock reconciliation',
-      'Discount rules & customer pricing',
-      'GST ledger, E-Way Bill & 15+ reports',
+      'Everything in Ultra Lite',
+      'Quotation & Sales Order',
+      'Cancellation & Modify Submitted Bill',
+      'Purchase Invoice, Price List Update & Purchase Desk',
+      'Barcode printing & Item Barcodes on phone',
+      'Stock Ledger, Outstanding & 10 business reports',
+    ],
+    cta: 'Talk to us',
+  },
+  {
+    id: 'standard',
+    name: 'Standard',
+    tagline: 'Wholesale traders with stores and books',
+    price: null, // TODO: set yearly price
+    period: '/ year',
+    featured: true,
+    highlights: [
+      'Everything in Lite',
+      'Purchase Order & Landed Cost Voucher',
+      'Store Transfer, Repack & Stock Reconciliation',
+      'General Ledger, Journal, Cheques & reconciliation',
+      'Bank statement import & Paytm receipts',
+      'Discount rules, cost center & batch reports',
     ],
     cta: 'Book a demo',
   },
   {
     id: 'enterprise',
     name: 'Enterprise',
-    tagline: 'Multi-store groups with staff and loyalty',
+    tagline: 'Multi-store groups with staff and catalogues',
     price: null, // TODO: set yearly price, or keep null for "Contact us"
     period: '/ year',
-    users: 'Unlimited users',
-    stores: 'Unlimited stores',
-    modules: 'all',
     highlights: [
-      'Everything in Business',
-      'HRMS, attendance & biometric devices',
+      'Everything in Standard',
+      'AI Chat for sales, stock and ledger questions',
+      'Catalogue editor, viewer & TV Display',
+      'HRMS with eSSL attendance machines',
       'Incentive earn / redeem program',
-      'Live bill panels & real-time sync',
-      'Priority support & on-site training',
+      'Order Reminder, Loading Receipt & Parcel Address',
     ],
     cta: 'Contact sales',
   },
 ]
 
+// Free with every plan — never licence gated in the app.
+export const freeScreens = ['Stock Check', 'WhatsApp Link & Chat', 'Competitive Items', 'Document Print']
+
 // One-time and optional charges shown under the plan cards.
 export const extras = [
   { item: 'Implementation, data migration & setup', price: null, unit: 'one-time' }, // TODO
   { item: 'On-site staff training (per day)', price: null, unit: 'per day' }, // TODO
-  { item: 'Additional user', price: null, unit: 'per user / year' }, // TODO
-  { item: 'Additional store / warehouse', price: null, unit: 'per store / year' }, // TODO
+  { item: 'Single screen from a higher plan (add-on)', price: null, unit: 'per screen / year' }, // TODO
   { item: 'Annual support & updates after year 1', price: null, unit: 'per year' }, // TODO
 ]
 

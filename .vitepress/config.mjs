@@ -44,15 +44,20 @@ export default defineConfig({
           items: [
             { text: 'Sales & billing', link: '/guide/sales' },
             { text: 'Cashier desk', link: '/guide/cashier' },
+            { text: 'POS & phone billing', link: '/guide/pos-mobile' },
             { text: 'Purchase', link: '/guide/purchase' },
             { text: 'Inventory & stock', link: '/guide/stock' },
             { text: 'Payments & ledgers', link: '/guide/accounts' },
+            { text: 'Paytm & UPI', link: '/guide/paytm' },
           ],
         },
         {
           text: 'More modules',
           items: [
             { text: 'Pricing, discounts & offers', link: '/guide/discounts' },
+            { text: 'Catalogue & TV Display', link: '/guide/catalogue' },
+            { text: 'WhatsApp & email', link: '/guide/whatsapp' },
+            { text: 'AI Chat', link: '/guide/ai-chat' },
             { text: 'GST & compliance', link: '/guide/gst' },
             { text: 'Incentives & loyalty', link: '/guide/incentives' },
             { text: 'HRMS & attendance', link: '/guide/hrms' },

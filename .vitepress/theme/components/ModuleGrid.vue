@@ -1,17 +1,32 @@
 <script setup>
-// Copy of licensing_features_by_category.json from the ssplbilling app — re-copy after adding a page.
+// modules.json groups the app's dashboard tiles for visitors (ids from LICENSE_TIERS in
+// ssplbilling/api/license_api.py); tiers.json is a copy of license_tiers from license_features.json.
 import modules from '../../data/modules.json'
+import { tiers, free } from '../../data/tiers.json'
 
-const categories = Object.entries(modules).map(([name, items]) => ({ name, items }))
+const tierOf = {}
+for (const t of tiers) for (const id of t.tiles) tierOf[id] = { id: t.id, label: t.label }
+for (const id of free) tierOf[id] = { id: 'free', label: 'Free' }
+
+const categories = Object.entries(modules).map(([name, items]) => ({
+  name,
+  items: items.map((i) => ({ ...i, tier: tierOf[i.id] })),
+}))
 </script>
 
 <template>
+  <p class="legend">
+    Badge = lowest plan that includes the screen. Plans are cumulative, so every higher plan includes it too.
+  </p>
   <div class="module-grid">
     <div v-for="cat in categories" :key="cat.name" class="module">
       <h3>{{ cat.name }}</h3>
       <span class="count">{{ cat.items.length }} screens</span>
       <ul>
-        <li v-for="item in cat.items" :key="item.id">{{ item.name }}</li>
+        <li v-for="item in cat.items" :key="item.id">
+          <span>{{ item.name }}</span>
+          <span v-if="item.tier" class="tier" :class="'tier-' + item.tier.id">{{ item.tier.label }}</span>
+        </li>
       </ul>
     </div>
   </div>
@@ -42,8 +57,33 @@ const categories = Object.entries(modules).map(([name, items]) => ({ name, items
 }
 .module ul {
   margin: 10px 0 0;
-  padding-left: 18px;
   font-size: 14px;
   line-height: 1.7;
+  list-style: none;
+  padding-left: 0;
 }
+.module li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+.legend {
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+}
+.tier {
+  flex: none;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 8px;
+  border-radius: 999px;
+  line-height: 1.7;
+  border: 1px solid var(--vp-c-divider);
+  color: var(--vp-c-text-2);
+}
+.tier-lite { color: var(--vp-c-brand-1); border-color: var(--vp-c-brand-soft); }
+.tier-standard { color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); border-color: transparent; }
+.tier-enterprise { color: var(--vp-c-bg); background: var(--vp-c-brand-1); border-color: transparent; }
+.tier-free { color: var(--vp-c-green-1, #16a34a); border-color: currentColor; }
 </style>

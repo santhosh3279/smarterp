@@ -1,0 +1,106 @@
+{
+  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change.",
+  "tiers": [
+    {
+      "id": "ultra-lite",
+      "label": "Ultra Lite",
+      "tiles": [
+        "sales",
+        "mobile-bill",
+        "cashier",
+        "cashier-mobile",
+        "pos",
+        "payment",
+        "ledger",
+        "expense",
+        "daily-report",
+        "ssplbillingsettings",
+        "invoice-template",
+        "stock-template"
+      ]
+    },
+    {
+      "id": "lite",
+      "label": "Lite",
+      "tiles": [
+        "quotation",
+        "sales-order",
+        "cancellation",
+        "modifysubmitted",
+        "modify-submitted",
+        "Cashier-Management",
+        "purchase-invoice",
+        "pricelist-update",
+        "purchase-submit",
+        "stock-ledger",
+        "outstanding-bills",
+        "single-entry",
+        "barcode-print",
+        "item-barcode",
+        "reports",
+        "store-sale-report",
+        "stock-status-report",
+        "stock-aging-report",
+        "outstanding-customers-report",
+        "ledger-sales-purchase-report",
+        "item-sales-summary",
+        "store-wise-item-sales",
+        "fast-moving-items",
+        "material-transfer-report"
+      ]
+    },
+    {
+      "id": "standard",
+      "label": "Standard",
+      "tiles": [
+        "purchase-order",
+        "stock-reconciliation",
+        "store-transfer",
+        "repack",
+        "land-cost-voucher",
+        "journal-contra",
+        "cheques",
+        "unreconciled",
+        "payment-reconciliation",
+        "general-ledger",
+        "account-tree",
+        "bank-statement",
+        "paytm-link",
+        "paytm-unknown",
+        "cost-center-sale-report",
+        "batch-reports",
+        "pricing-rules",
+        "discount-rules",
+        "naming-settings"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "label": "Enterprise",
+      "tiles": [
+        "incentive-ledger",
+        "incentive-redeem",
+        "incentive-entry",
+        "loading-receipt",
+        "customer-enquiry",
+        "parcel-address",
+        "catelogue",
+        "catalogueviewer",
+        "offer-display",
+        "create-user",
+        "hrms",
+        "employee",
+        "essl-machines",
+        "ai-chat",
+        "order-reminder"
+      ]
+    }
+  ],
+  "free": [
+    "stock-check",
+    "whatsapp-link",
+    "whatsapp-chat",
+    "competitive",
+    "document-print"
+  ]
+}

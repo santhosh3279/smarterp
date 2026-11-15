@@ -1,75 +1,314 @@
 {
-  "Sales & Customers": [
-    { "id": "sales", "name": "Sales Invoice" },
-    { "id": "sales-order", "name": "Sales Order" },
-    { "id": "quotation", "name": "Quotation" },
-    { "id": "ledger", "name": "Customer Ledger" },
-    { "id": "cheques", "name": "Cheque Register" },
-    { "id": "customer-enquiry", "name": "Customer Enquiry" },
-    { "id": "offer-display", "name": "Offer Display" },
-    { "id": "catelogue", "name": "Catalogue" },
-    { "id": "catalogueviewer", "name": "Catalogue Viewer" }
+  "Sales & Billing": [
+    {
+      "id": "sales",
+      "name": "Sales Invoice"
+    },
+    {
+      "id": "pos",
+      "name": "POS Billing"
+    },
+    {
+      "id": "mobile-bill",
+      "name": "Mobile Bill"
+    },
+    {
+      "id": "quotation",
+      "name": "Quotation"
+    },
+    {
+      "id": "sales-order",
+      "name": "Sales Order"
+    },
+    {
+      "id": "cancellation",
+      "name": "Cancellation"
+    },
+    {
+      "id": "modifysubmitted",
+      "name": "Modify Submitted Bill"
+    },
+    {
+      "id": "customer-enquiry",
+      "name": "Customer Enquiry"
+    },
+    {
+      "id": "loading-receipt",
+      "name": "Loading Receipt"
+    },
+    {
+      "id": "parcel-address",
+      "name": "Parcel Address"
+    }
+  ],
+  "Cashier & Payments": [
+    {
+      "id": "cashier",
+      "name": "Cashier Desk"
+    },
+    {
+      "id": "cashier-mobile",
+      "name": "Cashier Mobile"
+    },
+    {
+      "id": "Cashier-Management",
+      "name": "Cashier Management"
+    },
+    {
+      "id": "payment",
+      "name": "Payment Receipt"
+    },
+    {
+      "id": "paytm-link",
+      "name": "Paytm Receipt"
+    },
+    {
+      "id": "paytm-unknown",
+      "name": "Paytm Unknown Payments"
+    },
+    {
+      "id": "single-entry",
+      "name": "Single Entry"
+    },
+    {
+      "id": "expense",
+      "name": "Cash Box Entry"
+    },
+    {
+      "id": "cheques",
+      "name": "Cheque Register"
+    }
+  ],
+  "Accounts & Ledgers": [
+    {
+      "id": "ledger",
+      "name": "Customer Ledger"
+    },
+    {
+      "id": "outstanding-bills",
+      "name": "Outstanding Bills"
+    },
+    {
+      "id": "general-ledger",
+      "name": "General Ledger"
+    },
+    {
+      "id": "journal-contra",
+      "name": "Journal Contra"
+    },
+    {
+      "id": "unreconciled",
+      "name": "Unreconciled Entries"
+    },
+    {
+      "id": "payment-reconciliation",
+      "name": "Payment Reconciliation"
+    },
+    {
+      "id": "bank-statement",
+      "name": "Bank Statement Import"
+    },
+    {
+      "id": "account-tree",
+      "name": "Chart of Accounts"
+    }
   ],
   "Purchase & Suppliers": [
-    { "id": "purchase-invoice", "name": "Purchase Invoice" },
-    { "id": "purchase-submit", "name": "Purchase Desk" },
-    { "id": "purchase-order", "name": "Purchase Order" },
-    { "id": "pricelist-update", "name": "Price List Update" },
-    { "id": "land-cost-voucher", "name": "Landed Cost Voucher" }
-  ],
-  "HRMS & Employees": [
-    { "id": "hrms", "name": "HRMS Dashboard" },
-    { "id": "employee", "name": "Employee Directory" }
-  ],
-  "Cashier & Financials": [
-    { "id": "cashier", "name": "Cashier Desk" },
-    { "id": "Cashier-Management", "name": "Cashier Management" },
-    { "id": "general-ledger", "name": "General Ledger" },
-    { "id": "journal-contra", "name": "Journal Contra" },
-    { "id": "payment", "name": "Payment Receipt" },
-    { "id": "payment-reconciliation", "name": "Payment Reconciliation" },
-    { "id": "expense", "name": "Cash Box Entry" },
-    { "id": "single-entry", "name": "Single Entry" },
-    { "id": "account-tree", "name": "Chart of Accounts" },
-    { "id": "cancellation", "name": "Cancellation" },
-    { "id": "modifysubmitted", "name": "Modify Submitted Bill" },
-    { "id": "unreconciled", "name": "Unreconciled Entries" }
+    {
+      "id": "purchase-invoice",
+      "name": "Purchase Invoice"
+    },
+    {
+      "id": "pricelist-update",
+      "name": "Price List Update"
+    },
+    {
+      "id": "purchase-submit",
+      "name": "Purchase Desk"
+    },
+    {
+      "id": "purchase-order",
+      "name": "Purchase Order"
+    },
+    {
+      "id": "land-cost-voucher",
+      "name": "Landed Cost Voucher"
+    },
+    {
+      "id": "order-reminder",
+      "name": "Order Reminder"
+    }
   ],
   "Inventory & Stock": [
-    { "id": "stock-reconciliation", "name": "Stock Reconciliation" },
-    { "id": "stock-ledger", "name": "Stock Ledger" },
-    { "id": "store-transfer", "name": "Store Transfer" },
-    { "id": "repack", "name": "Repack Entry" },
-    { "id": "pricing-rules", "name": "Discount Rules (Pricing Rules)" },
-    { "id": "discount-rules", "name": "Discount Rules" },
-    { "id": "barcode-print", "name": "Print Barcodes" },
-    { "id": "loading-receipt", "name": "Loading Receipt" },
-    { "id": "parcel-address", "name": "Parcel Address" }
+    {
+      "id": "stock-ledger",
+      "name": "Stock Ledger"
+    },
+    {
+      "id": "barcode-print",
+      "name": "Print Barcodes"
+    },
+    {
+      "id": "item-barcode",
+      "name": "Item Barcodes (mobile)"
+    },
+    {
+      "id": "stock-reconciliation",
+      "name": "Stock Reconciliation"
+    },
+    {
+      "id": "store-transfer",
+      "name": "Store Transfer"
+    },
+    {
+      "id": "repack",
+      "name": "Repack Entry"
+    }
   ],
-  "Tax & Reporting": [
-    { "id": "gst-dummy-ledger", "name": "WGB Payments (GST Dummy Ledger)" },
-    { "id": "gst-ledger", "name": "GST Ledger" },
-    { "id": "daily-report", "name": "Daily Report" },
-    { "id": "reports", "name": "Reports" },
-    { "id": "store-sale-report", "name": "Store Sale Report" },
-    { "id": "cost-center-sale-report", "name": "Cost Center Sale Report" },
-    { "id": "batch-reports", "name": "Batch Reports" },
-    { "id": "stock-status-report", "name": "Stock Status Report" },
-    { "id": "stock-aging-report", "name": "Stock Aging Report" },
-    { "id": "outstanding-customers-report", "name": "Outstanding Customers Report" },
-    { "id": "ledger-sales-purchase-report", "name": "Ledger Sales & Purchase" },
-    { "id": "item-sales-summary", "name": "Item Sales Summary" },
-    { "id": "store-wise-item-sales", "name": "Store Wise Item Sales" },
-    { "id": "fast-moving-items", "name": "Fast Moving Items" },
-    { "id": "material-transfer-report", "name": "Material Transfer Report" }
+  "Pricing & Catalogue": [
+    {
+      "id": "pricing-rules",
+      "name": "Discount Rules"
+    },
+    {
+      "id": "offer-display",
+      "name": "Catalogue Editor"
+    },
+    {
+      "id": "catalogueviewer",
+      "name": "Catalogue Viewer"
+    },
+    {
+      "id": "catelogue",
+      "name": "TV Display"
+    },
+    {
+      "id": "create-user",
+      "name": "Customer Website Login"
+    }
   ],
-  "Incentives": [
-    { "id": "incentive-ledger", "name": "Incentive Ledger" },
-    { "id": "incentive-redeem", "name": "Incentive Redeem" },
-    { "id": "incentive-entry", "name": "Incentive Entry" }
+  "Reports & AI": [
+    {
+      "id": "daily-report",
+      "name": "Daily Report"
+    },
+    {
+      "id": "reports",
+      "name": "Reports"
+    },
+    {
+      "id": "store-sale-report",
+      "name": "Store Sale Report"
+    },
+    {
+      "id": "stock-status-report",
+      "name": "Stock Status Report"
+    },
+    {
+      "id": "stock-aging-report",
+      "name": "Stock Aging Report"
+    },
+    {
+      "id": "outstanding-customers-report",
+      "name": "Outstanding Customers Report"
+    },
+    {
+      "id": "ledger-sales-purchase-report",
+      "name": "Ledger Sales & Purchase"
+    },
+    {
+      "id": "item-sales-summary",
+      "name": "Item Sales Summary"
+    },
+    {
+      "id": "store-wise-item-sales",
+      "name": "Store Wise Item Sales"
+    },
+    {
+      "id": "fast-moving-items",
+      "name": "Fast Moving Items"
+    },
+    {
+      "id": "material-transfer-report",
+      "name": "Material Transfer Report"
+    },
+    {
+      "id": "cost-center-sale-report",
+      "name": "Cost Center Sale Report"
+    },
+    {
+      "id": "batch-reports",
+      "name": "Batch Reports"
+    },
+    {
+      "id": "ai-chat",
+      "name": "AI Chat"
+    }
   ],
-  "System Settings": [
-    { "id": "ssplbillingsettings", "name": "SSPL Billing Settings" },
-    { "id": "naming-settings", "name": "Naming Settings" }
+  "HRMS & Incentives": [
+    {
+      "id": "hrms",
+      "name": "HRMS Dashboard"
+    },
+    {
+      "id": "employee",
+      "name": "Employee Directory"
+    },
+    {
+      "id": "essl-machines",
+      "name": "eSSL Attendance Machines"
+    },
+    {
+      "id": "incentive-entry",
+      "name": "Incentive Entry"
+    },
+    {
+      "id": "incentive-ledger",
+      "name": "Incentive Ledger"
+    },
+    {
+      "id": "incentive-redeem",
+      "name": "Incentive Redeem"
+    }
+  ],
+  "Settings & Templates": [
+    {
+      "id": "ssplbillingsettings",
+      "name": "Settings"
+    },
+    {
+      "id": "invoice-template",
+      "name": "Invoice Templates"
+    },
+    {
+      "id": "stock-template",
+      "name": "Stock Templates"
+    },
+    {
+      "id": "naming-settings",
+      "name": "Naming Settings"
+    }
+  ],
+  "Included free": [
+    {
+      "id": "stock-check",
+      "name": "Stock Check (mobile)"
+    },
+    {
+      "id": "whatsapp-link",
+      "name": "WhatsApp Link"
+    },
+    {
+      "id": "whatsapp-chat",
+      "name": "WhatsApp Chat"
+    },
+    {
+      "id": "competitive",
+      "name": "Competitive Items"
+    },
+    {
+      "id": "document-print",
+      "name": "Document Print"
+    }
   ]
 }

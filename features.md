@@ -11,31 +11,54 @@ Smart ERP is a fast front-end for ERPNext, built for wholesale and retail counte
 ## Highlights
 
 ### Sales & billing
-- **Sales Entry** — keyboard-driven draft invoice entry with barcode scanning
-- **Cashier Desk** — collect payment across multiple modes and submit
+- **Sales Entry** — keyboard-driven draft invoice entry with barcode scanning, batch picker and live offer hints
+- **POS Billing** — bill and collect payment on one screen
+- **Mobile Bill** — phone billing with camera barcode scan and on-screen keypad
+- **Cashier Desk & Cashier Mobile** — collect payment across multiple modes and submit, at the counter or on a phone
 - **Single Entry** — one-shot billing for smaller counters
-- **Sales Order & Quotation** — capture orders ahead of invoicing
-- **Catalogue & Catalogue Viewer** — browse items with images and build orders
+- **Quotation & Sales Order** — capture orders ahead of invoicing; turn a sales order into a draft bill in one click
 - **Cancellation & Modify Submitted Bill** — controlled corrections with automatic reversal of stock, ledger and incentives
+
+### Payments
+- **Paytm card machines** — send UPI or card amounts straight to the counter's machine; amount and reference are filled in when paid
+- **UPI QR and pay links** — on-screen dynamic QR, or a pay link sent to the customer's WhatsApp
+- **Paytm Receipt & Unknown Payments** — collect dues against the ledger, and book payments that arrived outside Smart ERP
+- **Bank Statement import** — upload Excel or PDF statements, match to the ledger and post what is missing
 
 ### Purchase
 - Purchase Invoice, Purchase Order and Purchase Desk for review and submit
-- Price List Update for bulk rate changes
+- Price List Update with supplier and Competitive Item percentages
+- Order Reminder for suppliers due for ordering
 - Landed Cost Voucher to spread freight and duty onto received stock
 
 ### Inventory
 - Store Transfer, Repack, Stock Reconciliation
-- Barcode label printing
+- Item variants and batch tracking
+- Barcode label printing, and barcodes added from a phone
 - Loading Receipt and Parcel Address for dispatch
 
 ### Accounts
 - Customer Ledger and General Ledger with running balances
 - Payment Receipt, Journal / Contra, Cash Box Entry
-- Cheque Register and Unreconciled Entries
+- Cheque Register, Unreconciled Entries and Payment Reconciliation
+
+### WhatsApp & email
+- Send bills and ledgers on WhatsApp from the print window
+- WhatsApp Chat with customers on the business number
+- Daily sales summary on WhatsApp
+- Email bills when an outgoing mail account is set up
+
+### Catalogue & TV Display
+- Catalogues with images, folders and variant pickers
+- Customer website login with their own price list, cart and checkout
+- In-store TV displays: live cards, spotlight slideshow and Mat Glider
+
+### AI Chat
+- Ask about sales, stock, outstanding, P&L, GST and more in plain language
+- Charts, Excel export, quick buttons and saved questions
 
 ### GST & compliance
 - GSTIN validation on Sales and Purchase Invoices
-- GST Ledger for return filing
 - E-Way Bill generation
 
 ### Real-time

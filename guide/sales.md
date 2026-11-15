@@ -41,13 +41,23 @@ For counters where the same person bills and collects payment, **Single Entry** 
 
 Use **Sales Order** to book an order now and bill it later — for example, when goods are packed and dispatched over several days.
 
+When the goods are ready, **Create Sales Invoice** on a submitted order makes a draft bill with the order's items and taxes, using your own warehouse, cost center and the series price list. The draft opens in Sales Invoice for review.
+
 ## Catalogue
 
-**Catalogue** and **Catalogue Viewer** show items with images and stock, so customers can browse and build an order with the salesperson. The cart turns into an order or bill.
+**Catalogue Viewer** shows items with images and offers, so customers can browse and build an order with the salesperson. The cart turns into an order or bill. See [Catalogue & TV Display](./catalogue) for setting up catalogues, customer logins and in-store screens.
 
 ## Customer Enquiry
 
 Record what a customer asked for that you didn't have in stock. Use it to plan purchases.
+
+## Batches and multi-UOM items
+
+For batch-tracked items, a batch picker opens on the row so you choose the batch being sold. For items sold in several units (piece, box, case), the conversion factor is shown next to the UOM on every row.
+
+## Offers while billing
+
+When an item has a discount rule, its offer shows on the row as you enter quantity — including a hint such as "add 2 more to get the offer" when the customer is close to the next slab.
 
 ## Corrections after submit
 
