@@ -18,7 +18,7 @@ The application runs on your local network. Item and customer search uses a brow
 
 ## How many counters can bill at the same time?
 
-There is no limit from the software. Each counter is a browser tab; draft bills from all counters appear at the Cashier Desk.
+Each counter is a browser tab, and your plan sets how many tabs can be open at the same time across all users: 1 on Ultra Lite, 3 on Lite, 10 on Standard and 100 on Enterprise. Draft bills from all counters appear at the Cashier Desk.
 
 ## Can I restrict what each user sees?
 

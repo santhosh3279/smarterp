@@ -14,6 +14,7 @@ export const plans = [
     id: 'ultra-lite',
     name: 'Ultra Lite',
     tagline: 'One counter getting off paper',
+    tabs: 1,
     price: null, // TODO: set yearly price, e.g. 15000
     period: '/ year',
     highlights: [
@@ -28,6 +29,7 @@ export const plans = [
     id: 'lite',
     name: 'Lite',
     tagline: 'Shops that buy, label and report',
+    tabs: 3,
     price: null, // TODO: set yearly price
     period: '/ year',
     highlights: [
@@ -44,6 +46,7 @@ export const plans = [
     id: 'standard',
     name: 'Standard',
     tagline: 'Wholesale traders with stores and books',
+    tabs: 10,
     price: null, // TODO: set yearly price
     period: '/ year',
     featured: true,
@@ -61,6 +64,7 @@ export const plans = [
     id: 'enterprise',
     name: 'Enterprise',
     tagline: 'Multi-store groups with staff and catalogues',
+    tabs: 100,
     price: null, // TODO: set yearly price, or keep null for "Contact us"
     period: '/ year',
     highlights: [
@@ -73,6 +77,16 @@ export const plans = [
     ],
     cta: 'Contact sales',
   },
+]
+
+// `tabs` = concurrent tabs the licence allows (max_tabs in the app's licence) across all users.
+
+// Shown as its own section under the plan cards.
+export const additionalInfo = [
+  { title: 'Paytm seamless integration', details: 'Card and UPI payments from Paytm are recorded on the bill automatically — no retyping amounts or references.' },
+  { title: 'QR straight to the customer through the swiping machine', details: 'Send the bill amount to the Paytm card machine, which shows the UPI QR to the customer.' },
+  { title: 'Bank integration', details: 'Import bank statements, match them to the ledger and post the missing entries.' },
+  { title: 'WhatsApp integration', details: 'Send bills, ledgers and pay links on WhatsApp, and chat with customers from Smart ERP.' },
 ]
 
 // Free with every plan — never licence gated in the app.

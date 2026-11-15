@@ -1,5 +1,5 @@
 <script setup>
-import { plans, extras, billingNote, freeScreens, formatPrice } from '../../data/plans.js'
+import { plans, extras, billingNote, freeScreens, additionalInfo, formatPrice } from '../../data/plans.js'
 import { withBase } from 'vitepress'
 
 defineProps({
@@ -18,6 +18,7 @@ defineProps({
           <span class="amount">{{ formatPrice(plan.price) }}</span>
           <span v-if="plan.price !== null" class="period">{{ plan.period }}</span>
         </div>
+        <p class="tabs">{{ plan.tabs }} concurrent tab{{ plan.tabs === 1 ? '' : 's' }}</p>
         <ul class="highlights">
           <li v-for="h in plan.highlights" :key="h">{{ h }}</li>
         </ul>
@@ -28,6 +29,16 @@ defineProps({
       Free with every plan: {{ freeScreens.join(', ') }}. AI Chat is an add-on for any plan, and any single screen from a higher plan can be added on.
       {{ billingNote }}
     </p>
+
+    <div class="additional">
+      <h3>Additional information</h3>
+      <div class="additional-grid">
+        <div v-for="a in additionalInfo" :key="a.title" class="additional-item">
+          <strong>{{ a.title }}</strong>
+          <p>{{ a.details }}</p>
+        </div>
+      </div>
+    </div>
 
     <table v-if="showExtras" class="extras">
       <thead>
@@ -96,6 +107,39 @@ defineProps({
 .period {
   color: var(--vp-c-text-2);
   margin-left: 4px;
+}
+.tabs {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.additional {
+  margin-top: 28px;
+}
+.additional h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  border: none;
+  padding: 0;
+}
+.additional-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+.additional-item {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.additional-item strong {
+  font-size: 15px;
+}
+.additional-item p {
+  margin: 6px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--vp-c-text-2);
 }
 .highlights {
   list-style: none;
