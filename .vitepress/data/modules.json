@@ -93,6 +93,10 @@
       "name": "General Ledger"
     },
     {
+      "id": "party-bills",
+      "name": "Party Bills"
+    },
+    {
       "id": "journal-contra",
       "name": "Journal Contra"
     },

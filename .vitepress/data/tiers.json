@@ -1,5 +1,5 @@
 {
-  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change. Site override: ai-chat is sold as a separate add-on (removed from enterprise, listed in addons). Site override: mobile-bill, stock-check, whatsapp-link and whatsapp-chat are sold in Enterprise (removed from ultra-lite / free).",
+  "_source": "Copied from license_tiers in ssplbilling/license_features.json \u2014 re-copy when tiers change. Site override: ai-chat is sold as a separate add-on (removed from enterprise, listed in addons). Site override: mobile-bill, stock-check, whatsapp-link and whatsapp-chat are sold in Enterprise (removed from ultra-lite / free). Synced from the app on 2026-12-18: party-bills added to standard.",
   "tiers": [
     {
       "id": "ultra-lite",
@@ -62,6 +62,7 @@
         "unreconciled",
         "payment-reconciliation",
         "general-ledger",
+        "party-bills",
         "account-tree",
         "bank-statement",
         "paytm-link",

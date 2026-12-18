@@ -1,3 +1,7 @@
+---
+description: "Send bills, ledgers and pay links on WhatsApp, chat with customers and email bills from Smart ERP."
+---
+
 # WhatsApp & email
 
 ## Linking WhatsApp

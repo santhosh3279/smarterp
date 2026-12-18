@@ -1,3 +1,7 @@
+---
+description: "Create sales bills in Smart ERP: keyboard entry, barcode scanning, batches, multi-UOM items, offers, quotations, sales orders and corrections."
+---
+
 # Sales & billing
 
 Billing in Smart ERP is done in **two steps**: the biller prepares the bill as a draft, and the cashier collects payment and submits it. This keeps the billing counter moving while payment is handled separately.
@@ -53,7 +57,9 @@ Record what a customer asked for that you didn't have in stock. Use it to plan p
 
 ## Batches and multi-UOM items
 
-For batch-tracked items, a batch picker opens on the row so you choose the batch being sold. For items sold in several units (piece, box, case), the conversion factor is shown next to the UOM on every row.
+For batch-tracked items, a batch picker opens on the row so you choose the batch being sold. For items sold in several units (piece, box, case), you pick the unit first and then the quantity, and the conversion factor is shown next to the UOM on every row.
+
+Changing the item on a row asks for confirmation first, on new and saved bills alike, so a stray keystroke does not replace an item.
 
 ## Offers while billing
 

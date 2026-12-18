@@ -1,3 +1,7 @@
+---
+description: "Users, access and settings in Smart ERP: create users, grant screens per role and set app-wide preferences."
+---
+
 # Users, access & settings
 
 These screens are for administrators.

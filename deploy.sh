@@ -9,6 +9,11 @@ if [[ -n "$(git status --porcelain)" ]]; then
 	exit 1
 fi
 
+if [[ -z "${SITE_URL:-}" ]]; then
+	echo "Warning: SITE_URL is not set, so the sitemap, canonical links and absolute share-image URLs are left out." >&2
+	echo "         Run it as: SITE_URL=https://your-domain ./deploy.sh" >&2
+fi
+
 npm run build
 
 SRC_SHA=$(git rev-parse --short HEAD)

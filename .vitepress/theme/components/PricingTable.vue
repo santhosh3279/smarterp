@@ -1,5 +1,5 @@
 <script setup>
-import { plans, extras, billingNote, additionalInfo, amc, formatPrice } from '../../data/plans.js'
+import { plans, extras, billingNote, additionalInfo, amc, formatPrice, startingPrice } from '../../data/plans.js'
 import { withBase } from 'vitepress'
 
 defineProps({
@@ -9,14 +9,16 @@ defineProps({
 
 <template>
   <div class="pricing">
+    <p class="starting">{{ startingPrice }}</p>
     <div class="plans">
       <div v-for="plan in plans" :key="plan.id" class="plan" :class="{ featured: plan.featured }">
         <div v-if="plan.featured" class="badge">Most popular</div>
         <h3>{{ plan.name }}</h3>
         <p class="tagline">{{ plan.tagline }}</p>
         <div class="price">
-          <span class="amount">{{ formatPrice(plan.price) }}</span>
-          <span v-if="plan.price !== null" class="period">{{ plan.period }}</span>
+          <span v-if="plan.pricePrefix" class="prefix">{{ plan.pricePrefix }}</span>
+          <span class="amount">{{ plan.priceText || formatPrice(plan.price) }}</span>
+          <span v-if="plan.priceText || plan.price !== null" class="period">{{ plan.period }}</span>
         </div>
         <p class="tabs">{{ plan.tabs }} concurrent tab{{ plan.tabs === 1 ? '' : 's' }}</p>
         <ul class="highlights">
@@ -135,6 +137,21 @@ defineProps({
 .period {
   color: var(--vp-c-text-2);
   margin-left: 4px;
+}
+.prefix {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--vp-c-text-2);
+}
+.starting {
+  display: inline-block;
+  margin: 0;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-weight: 700;
 }
 .tabs {
   margin: 0 0 12px;

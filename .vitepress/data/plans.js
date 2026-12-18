@@ -7,6 +7,9 @@
 export const currency = '₹'
 export const billingNote = 'Prices exclude GST. Billed per company, per year.'
 
+// Shown above the plan cards on the home and pricing pages.
+export const startingPrice = 'Plans start at ₹10,000 onwards'
+
 // Plans mirror the licence tiers in the app (LICENSE_TIERS in ssplbilling/api/license_api.py).
 // Tiers are cumulative: each plan includes every screen of the plans before it.
 export const plans = [
@@ -15,8 +18,11 @@ export const plans = [
     name: 'Ultra Lite',
     tagline: 'One counter getting off paper',
     tabs: 1,
-    price: null, // TODO: set yearly price, e.g. 15000
-    period: '/ year',
+    price: null, // TODO: set exact yearly price
+    // `priceText` overrides the formatted price, e.g. for a "starts at" figure.
+    priceText: '₹10,000',
+    pricePrefix: 'Starts at',
+    period: 'onwards',
     highlights: [
       'Sales Invoice & POS Billing',
       'Cashier Desk on desktop and phone',
@@ -54,7 +60,7 @@ export const plans = [
       'Everything in Lite',
       'Purchase Order & Landed Cost Voucher',
       'Store Transfer, Repack & Stock Reconciliation',
-      'General Ledger, Journal, Cheques & reconciliation',
+      'General Ledger, Party Bills, Journal, Cheques & reconciliation',
       'Bank statement import & Paytm receipts',
       'Discount rules, cost center & batch reports',
     ],
@@ -109,10 +115,19 @@ export const amc = {
   ],
 }
 
+// Cloud hosting packages (Smart ERP hosted on a Hostinger VPS). Shown on the home page and pricing page.
+export const cloudHosting = {
+  provider: 'Hostinger',
+  priceText: '₹2,500',
+  suffix: 'onwards',
+}
+
 // Shown as its own section under the plan cards.
 export const additionalInfo = [
   { title: 'Paytm seamless integration', details: 'Card and UPI payments from Paytm are recorded on the bill automatically — no retyping amounts or references.' },
-  { title: 'QR straight to the customer through the swiping machine', details: 'Send the bill amount to the Paytm card machine, which shows the UPI QR to the customer.' },
+  { title: 'QR straight to the EDC machine', details: 'Send the bill amount to the Paytm EDC (card swiping) machine, which shows the UPI QR to the customer. Card swipes are recorded the same way.' },
+  { title: 'All common printers', details: 'Thermal receipt printers, barcode label printers, laser and inkjet printers — any printer your computer can print to.' },
+  { title: 'Cloud hosting', details: 'Smart ERP hosted for you on a Hostinger VPS: no server to buy, no upfront hardware cost. Packages start at ₹2,500 onwards.' },
   { title: 'Bank integration', details: 'Import bank statements, match them to the ledger and post the missing entries.' },
   { title: 'WhatsApp integration', details: 'Send bills, ledgers and pay links on WhatsApp, and chat with customers from Smart ERP. Included in Enterprise.' },
 ]

@@ -1,3 +1,7 @@
+---
+description: "GST in Smart ERP: GSTIN validation, E-Invoicing with IRN and signed QR, and E-Way Bill generation."
+---
+
 # GST & compliance
 
 ## GSTIN validation

@@ -1,3 +1,7 @@
+---
+description: "POS Billing on one screen, and billing from a phone with Mobile Bill, Cashier Mobile and camera barcode scanning."
+---
+
 # POS & phone billing
 
 ## POS Billing

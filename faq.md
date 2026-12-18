@@ -1,4 +1,5 @@
 ---
+description: "Answers about Smart ERP: ERPNext, own server or cloud, offline use, counters, user access, printers, WhatsApp, Paytm EDC machines, phone billing and pricing."
 title: FAQ
 ---
 
@@ -26,7 +27,7 @@ Yes. An administrator chooses which dashboard tiles each user can open. Billers,
 
 ## Which printers are supported?
 
-Any printer that works with the browser, including thermal receipt printers and A4 laser printers. Each document type can be mapped to its own printer and print format.
+Any printer that works with the browser: thermal receipt printers (58 mm and 80 mm), barcode label printers, and laser and inkjet printers for A4 / A5. Each document type can be mapped to its own printer and print format. See [Printing](./guide/printing).
 
 ## Can I upgrade my plan later?
 
@@ -36,9 +37,9 @@ Yes. Additional modules are unlocked by updating the licence — no reinstall, a
 
 Yes, on the Enterprise plan. Smart ERP links to your WhatsApp business number through a WhatsApp gateway. Bills go out from the print window, and staff can chat with customers from the WhatsApp Chat screen. See [WhatsApp & email](./guide/whatsapp).
 
-## Does it work with Paytm card machines?
+## Does it work with Paytm EDC (card) machines?
 
-Yes. The cashier sends the UPI or card amount straight to the counter's Paytm machine, and the payment is recorded as soon as it clears. See [Paytm & UPI](./guide/paytm).
+Yes. The cashier sends the UPI or card amount straight to the counter's Paytm EDC machine. For UPI the machine shows the QR for that amount; the payment is recorded on the bill as soon as it clears. See [Paytm & UPI](./guide/paytm).
 
 ## Can I bill from a phone?
 

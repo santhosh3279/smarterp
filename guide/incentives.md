@@ -1,3 +1,7 @@
+---
+description: "Staff incentives and customer loyalty in Smart ERP: series-wise incentive rules, earn and redeem."
+---
+
 # Incentives & loyalty
 
 Reward customers or staff with incentive points based on what they buy or sell.

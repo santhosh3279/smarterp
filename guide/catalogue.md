@@ -1,3 +1,7 @@
+---
+description: "Build catalogues and an online store in Smart ERP, with customer logins, cart and checkout, plus in-store TV displays."
+---
+
 # Catalogue & TV Display
 
 ## Catalogue Editor

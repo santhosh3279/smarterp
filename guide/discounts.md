@@ -1,3 +1,7 @@
+---
+description: "Price lists, customer pricing, slab discount rules and offers in Smart ERP, shown while billing, in catalogues and on TV screens."
+---
+
 # Pricing, discounts & offers
 
 ## Price lists

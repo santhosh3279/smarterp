@@ -1,3 +1,7 @@
+---
+description: "Get started with Smart ERP: what you need, logging in, and who does what at the billing counter, cashier desk and back office."
+---
+
 # Getting started
 
 Smart ERP is a fast billing and back-office screen set that runs in your web browser on top of ERPNext. This guide walks through the daily flow for each role.

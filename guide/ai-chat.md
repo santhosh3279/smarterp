@@ -1,3 +1,7 @@
+---
+description: "AI Chat in Smart ERP: ask about sales, stock, outstanding, P&L and GST in plain words and get tables, charts and Excel."
+---
+
 # AI Chat
 
 **AI Chat** answers business questions in plain language, using your live ERPNext data. It is an add-on that can be added to any plan.

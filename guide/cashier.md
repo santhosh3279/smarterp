@@ -1,3 +1,7 @@
+---
+description: "Collect payments at the Smart ERP cashier desk: split cash, UPI and card, day-end cash count by denomination and cashier management."
+---
+
 # Cashier desk
 
 The **Cashier Desk** (Shift+F5) lists all draft bills waiting for payment, from every billing counter, updated live.

@@ -28,6 +28,14 @@ npm run preview   # serve the built site on :5176
 Serving under a sub-path (e.g. `https://erp.example.com/site/`): build with
 `SITE_BASE=/site/ npm run build` (or start dev with the same variable).
 
+## SEO
+
+- Each page has a `description` in its frontmatter; the home page also sets `title`. Keep descriptions under ~160 characters.
+- Set the public address when building so the sitemap, canonical links, `robots.txt` sitemap line and absolute share-image URLs are written:
+  `SITE_URL=https://your-domain npm run build` (or `SITE_URL=https://your-domain ./deploy.sh`).
+- The link-preview image is `public/og-image.png` (1200×630).
+- Home page structured data (Organization + SoftwareApplication with the starting price) is in `.vitepress/config.mjs`.
+
 ## Deploy (build here, pull on the server)
 
 ```bash

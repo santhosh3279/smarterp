@@ -1,127 +1,101 @@
 ---
+title: GST Billing, POS & Inventory Software for Indian Shops
+description: "Smart ERP is GST billing, POS, stock and accounts software for Indian shops, built on ERPNext: fast keyboard billing, split payments, Paytm EDC and WhatsApp."
 layout: home
-
-hero:
-  name: Smart ERP
-  text: Fast billing that keeps up with your counter
-  tagline: Keyboard-first sales entry, split-payment cashier desk, stock, GST, ledgers and reports — on top of ERPNext.
-  image:
-    src: /logo.png
-    alt: Smart ERP logo
-  actions:
-    - theme: brand
-      text: See pricing
-      link: /pricing
-    - theme: alt
-      text: Read the guide
-      link: /guide/getting-started
-    - theme: alt
-      text: Book a demo
-      link: /contact
-
-features:
-  - icon: 🏬
-    title: Cash management by floor, shop and counter
-    details: Track cash collected on every floor, in every shop and at every counter, with day-end counts by denomination.
-  - icon: ☁️
-    title: Auto cloud backup every 6 hours
-    details: Your data is backed up to the cloud automatically every 6 hours, so a server problem never costs you a day's bills.
-  - icon: 🔠
-    title: Easy screens with big letters
-    details: Large, clear text and simple layouts that counter staff pick up on day one — easy to read even on a busy floor.
-  - icon: ⌨️
-    title: Bill at keyboard speed
-    details: Scan or type item codes, Tab through qty and discount, save with F8. No mouse needed on the billing counter.
-  - icon: 💳
-    title: Two-step or one-screen billing
-    details: Billers save drafts and the cashier collects split payments — or bill and collect on one POS Billing screen.
-  - icon: ⚡
-    title: Instant search, even offline
-    details: Items and customers are cached in the browser, so search returns in milliseconds on busy counters.
-  - icon: 📦
-    title: Stock that stays right
-    details: Stock updates as bills are saved. Store transfer, repack, landed cost and physical stock reconciliation built in.
-  - icon: 🧾
-    title: GST ready
-    details: GSTIN validation on every party and invoice, E-Invoicing and E-Way Bill generation from the invoice.
-  - icon: 📊
-    title: Reports owners actually read
-    details: Daily report, store-wise sales, fast movers, stock aging, outstanding customers and cash flow.
-  - icon: 🎁
-    title: Discounts & incentives
-    details: Slab discount rules, customer-specific prices, offer pages and an incentive earn / redeem program.
-  - icon: 🔴
-    title: Live across counters
-    details: Bill panels and ledger balances update in real time on every screen when an invoice is saved or submitted.
-  - icon: 📱
-    title: Bill from a phone
-    details: Mobile Bill with camera barcode scanning, Cashier Mobile and Stock Check for the shop floor.
-  - icon: 💬
-    title: Paytm and WhatsApp built in
-    details: Send amounts to the Paytm card machine, share UPI pay links, and send bills to customers on WhatsApp.
-  - icon: 🤖
-    title: Ask AI Chat
-    details: Optional add-on for any plan. Ask about sales, stock, outstanding or P&L in plain words and get tables, charts and Excel back.
-  - icon: 🛡️
-    title: Role-based access
-    details: Grant each user only the screens they need. Billers, cashiers and accounts staff see their own dashboards.
+pageClass: home-page
+markdownStyles: false
 ---
 
-<div class="home-section">
+<HomeHero />
 
-## Plans & rates
+<HomeOwners />
 
-<p class="lead">One licence per company. Four plans, each including the one before — upgrade any time.</p>
-
-<PricingTable />
-
-<p style="margin-top:12px"><a href="./pricing">Compare plans and optional services →</a></p>
-
+<div class="hs">
+<div class="hs-head">
+  <h2>What it does</h2>
+  <p>Everything a shop counter, a back office and an owner need, in one system.</p>
+</div>
+<HomeFeatures />
 </div>
 
-<div class="home-section">
-
-## How billing works
-
-<p class="lead">The same flow your counter already follows — just faster.</p>
-
-<div class="home-steps">
-  <div>
+<div class="hs hs-tint">
+<div class="hs-head">
+  <h2>How a bill moves</h2>
+  <p>The same flow your counter already follows, just faster.</p>
+</div>
+<ol class="hs-track">
+  <li>
     <h3>Biller enters the bill</h3>
     <p>Pick the customer, scan or search items and save a draft. Stock is reserved as you save.</p>
-  </div>
-  <div>
+  </li>
+  <li>
     <h3>Cashier collects payment</h3>
-    <p>Open the draft at the Cashier Desk, split the amount across payment modes and submit.</p>
-  </div>
-  <div>
+    <p>Open the draft at the Cashier Desk, split the amount across cash, UPI and card, and submit.</p>
+  </li>
+  <li>
     <h3>Print and dispatch</h3>
     <p>Print to the mapped printer, generate the E-Way Bill and record the loading receipt.</p>
-  </div>
-  <div>
+  </li>
+  <li>
     <h3>Books update themselves</h3>
     <p>Ledgers, GST, stock and incentives update instantly. Reports are ready at day end.</p>
+  </li>
+</ol>
+</div>
+
+<div class="hs">
+<div class="hs-head">
+  <h2>UPI QR straight to the EDC machine</h2>
+  <p>No typing the amount on the card machine. Smart ERP sends it, the EDC machine shows the UPI QR, and the bill settles when the customer pays.</p>
+</div>
+<EdcQrFlow />
+<p class="hs-more"><a href="./guide/paytm">How EDC and UPI payments work</a></p>
+</div>
+
+<div class="hs">
+<div class="hs-head">
+  <h2>Works with the printers you have</h2>
+  <p>Smart ERP prints through the browser, so any printer installed on your computer works.</p>
+</div>
+<dl class="hs-printers">
+  <div>
+    <dt>Thermal receipt</dt>
+    <dd>58 mm and 80 mm printers for counter bills and cash receipts.</dd>
   </div>
+  <div>
+    <dt>Barcode label</dt>
+    <dd>Item barcode labels with name and price for shelves and packs.</dd>
+  </div>
+  <div>
+    <dt>Laser and inkjet</dt>
+    <dd>A4 and A5 tax invoices, quotations, purchase orders, ledgers and reports.</dd>
+  </div>
+</dl>
+<p class="hs-more"><a href="./guide/printing">Printer setup and mapping</a></p>
 </div>
 
+<HomeCloud />
+
+<div class="hs hs-tint">
+<div class="hs-head">
+  <h2>Plans and rates</h2>
+  <p>One licence per company. Four plans, each including the one before. Upgrade any time.</p>
+</div>
+<PricingTable />
+<p class="hs-more"><a href="./pricing">Compare plans and optional services</a></p>
 </div>
 
-<div class="home-section">
-
-## Everything in the box
-
-<p class="lead">Every screen below is a separate licensable module.</p>
-
+<div class="hs">
+<div class="hs-head">
+  <h2>Every screen in the box</h2>
+  <p>Each screen below is a separate licensable module.</p>
+</div>
 <ModuleGrid />
-
 </div>
 
-<div class="home-cta">
-
-## Ready to see it on your own data?
-
-<p class="lead">We set up a trial site with your items and customers.</p>
-
-<a class="VPButton medium brand" href="./contact" style="display:inline-block;padding:0 20px;line-height:40px;border-radius:20px;background:var(--vp-c-brand-1);color:white;font-weight:600;text-decoration:none">Book a demo</a>
-
+<div class="hs-cta">
+  <h2>See it on your own items and customers.</h2>
+  <p>We set up a trial site with your data, so your staff can try billing before you decide.</p>
+  <a class="hs-cta-btn" href="./contact">Book a demo</a>
+  <p class="hs-cta-mail">Or call <a href="tel:+919400319157">+91 94003 19157</a>, or email <a href="mailto:smarterp96@gmail.com">smarterp96@gmail.com</a></p>
 </div>

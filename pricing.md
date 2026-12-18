@@ -1,4 +1,5 @@
 ---
+description: "Smart ERP plans and rates: Ultra Lite, Lite, Standard and Enterprise. One licence per company, plans from ₹10,000. AMC, cloud hosting and add-ons explained."
 title: Pricing
 aside: false
 pageClass: pricing-page
@@ -6,7 +7,7 @@ pageClass: pricing-page
 
 # Pricing
 
-One licence per company, renewed yearly. Every plan includes software updates and remote support for the licence period.
+One licence per company, renewed yearly. Plans start at **₹10,000 onwards**. Every plan includes software updates and remote support for the licence period.
 
 <PricingTable show-extras />
 

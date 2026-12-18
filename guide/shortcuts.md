@@ -1,3 +1,7 @@
+---
+description: "Keyboard shortcuts in Smart ERP: bill actions, moving around the bill, item rows and the dashboard."
+---
+
 # Keyboard shortcuts
 
 Smart ERP is designed to be used without a mouse. Press **Shift+F1** on any billing screen to see the shortcuts for that screen.

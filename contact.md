@@ -1,4 +1,5 @@
 ---
+description: "Contact Smart ERP for a demo, a quote or support. Call +91 94003 19157 or email smarterp96@gmail.com."
 title: Contact
 ---
 
@@ -11,8 +12,8 @@ Book a demo, request a quote or ask for support.
 | | |
 |---|---|
 | **Company** | Sundaram and Sons Private Ltd. |
-| **Phone / WhatsApp** | +91 XXXXX XXXXX |
-| **Email** | sales@example.com |
+| **Phone / WhatsApp** | [+91 94003 19157](tel:+919400319157) — [chat on WhatsApp](https://wa.me/919400319157) |
+| **Email** | [smarterp96@gmail.com](mailto:smarterp96@gmail.com) |
 | **Support hours** | Monday – Saturday, 9:30 AM – 6:30 PM IST |
 | **Address** | Your office address |
 

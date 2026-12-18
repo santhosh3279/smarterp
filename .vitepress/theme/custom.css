@@ -3,100 +3,155 @@
   --vp-c-brand-2: #2563eb;
   --vp-c-brand-3: #3b82f6;
   --vp-c-brand-soft: rgba(37, 99, 235, 0.14);
-  --vp-home-hero-name-color: transparent;
-  --vp-home-hero-name-background: linear-gradient(120deg, #1d4ed8 20%, #0d9488);
-  --vp-home-hero-image-background-image: linear-gradient(-45deg, #3b82f6 40%, #14b8a6 50%);
-  --vp-home-hero-image-filter: blur(56px);
+
+  /* Smart ERP tokens, taken from the logo: navy wordmark, blue "ERP", cyan in the mark. */
+  --se-ink: #0e1b45;
+  --se-blue: #1d5fd0;
+  --se-cyan: #2ad1e6;
+  --se-counter: #13224f;
+  --se-tint: #f1f5fc;
+  --se-display: 'Anek Latin', var(--vp-font-family-base);
 }
 
 .dark {
   --vp-c-brand-1: #60a5fa;
   --vp-c-brand-2: #3b82f6;
   --vp-c-brand-3: #2563eb;
+  --se-ink: #e8eeff;
+  --se-blue: #4f8bf0;
+  --se-counter: #13224f;
+  --se-tint: #121a2e;
 }
 
-.home-section {
+/* ── Home page (index.md sets pageClass: home-page and markdownStyles: false) ── */
+.home-page .hs {
   max-width: 1152px;
   margin: 0 auto;
-  padding: 48px 24px 0;
+  padding: 72px 24px;
 }
-
-.home-section h2 {
-  font-size: 28px;
+.home-page .hs-tint {
+  max-width: none;
+  background: var(--se-tint);
+  padding-left: max(24px, calc((100% - 1104px) / 2));
+  padding-right: max(24px, calc((100% - 1104px) / 2));
+}
+.home-page .hs-head { margin-bottom: 32px; }
+.home-page .hs-head h2,
+.home-page .hs-cta h2 {
+  font-family: var(--se-display);
+  font-stretch: 80%;
   font-weight: 700;
-  line-height: 1.3;
-  margin-bottom: 8px;
-  border: none;
+  font-size: clamp(32px, 4.6vw, 48px);
+  line-height: 1.02;
+  color: var(--se-ink);
+  margin: 0;
+  max-width: 20ch;
+  text-wrap: balance;
 }
-
-.home-section .lead {
+.home-page .hs-head p {
+  margin: 14px 0 0;
+  max-width: 60ch;
+  font-size: 18px;
+  line-height: 1.55;
   color: var(--vp-c-text-2);
-  margin-bottom: 24px;
+}
+.home-page .hs-more { margin: 24px 0 0; font-weight: 600; }
+.home-page .hs a:not([class]) {
+  color: var(--se-blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.home-page a:focus-visible {
+  outline: 3px solid var(--se-cyan);
+  outline-offset: 3px;
+  border-radius: 4px;
 }
 
-.home-steps {
+/* How a bill moves: a real sequence, so it is numbered and joined by a line. */
+.home-page .hs-track {
+  list-style: none;
+  counter-reset: step;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+}
+@media (min-width: 900px) {
+  .home-page .hs-track { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+}
+.home-page .hs-track li {
+  counter-increment: step;
+  position: relative;
+  padding-top: 64px;
+}
+.home-page .hs-track li::before {
+  content: counter(step);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--se-ink);
+  color: var(--vp-c-bg);
+  font-family: var(--se-display);
+  font-size: 22px;
+  font-weight: 700;
+}
+@media (min-width: 900px) {
+  .home-page .hs-track li:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 21px;
+    left: 56px;
+    right: -20px;
+    border-top: 2px solid var(--se-ink);
+    opacity: 0.25;
+  }
+}
+.home-page .hs-track h3 { margin: 0; font-size: 19px; font-weight: 700; color: var(--vp-c-text-1); }
+.home-page .hs-track p { margin: 8px 0 0; font-size: 15px; line-height: 1.55; color: var(--vp-c-text-2); }
+
+/* Printers: a plain four-column list, not cards. */
+.home-page .hs-printers {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  counter-reset: step;
-}
-
-.home-steps > div {
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 12px;
-  padding: 20px;
-  background: var(--vp-c-bg-soft);
-}
-
-.home-steps > div::before {
-  counter-increment: step;
-  content: counter(step);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 28px;
-  height: 28px;
-  border-radius: 50%;
-  background: var(--vp-c-brand-1);
-  color: var(--vp-c-white);
-  font-weight: 700;
-  margin-bottom: 8px;
-}
-
-.home-steps h3 {
-  margin: 4px 0 6px;
-  font-size: 17px;
-}
-
-.home-steps p {
+  gap: 24px 36px;
   margin: 0;
-  color: var(--vp-c-text-2);
-  font-size: 14px;
 }
+.home-page .hs-printers > div { border-left: 3px solid var(--se-blue); padding-left: 16px; }
+.home-page .hs-printers dt { font-size: 17px; font-weight: 700; color: var(--vp-c-text-1); }
+.home-page .hs-printers dd { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--vp-c-text-2); }
 
-.home-cta {
-  text-align: center;
-  padding: 56px 24px 72px;
-}
+/* The closing band sits right on the footer. */
+.home-page .VPContent .VPHome { margin-bottom: 0; }
 
-/* Hero logo is wide (≈3.4:1), so widen the image slot beyond the default square. */
-.VPHero .image-src {
-  max-width: 280px;
-  max-height: none;
+/* Closing call to action on the counter navy. */
+.home-page .hs-cta {
+  background: var(--se-counter);
+  padding: 80px max(24px, calc((100% - 1104px) / 2)) 88px;
 }
-@media (min-width: 640px) {
-  .VPHero .image-src { max-width: 380px; }
+.home-page .hs-cta h2 { color: #fff; max-width: 18ch; }
+.home-page .hs-cta p { margin: 16px 0 0; max-width: 52ch; font-size: 18px; line-height: 1.55; color: #c9d3ea; }
+.home-page .hs-cta-btn {
+  display: inline-block;
+  margin-top: 32px;
+  padding: 0 28px;
+  line-height: 52px;
+  border-radius: 8px;
+  background: var(--se-cyan);
+  color: #04122e;
+  font-size: 17px;
+  font-weight: 700;
+  text-decoration: none;
 }
-@media (min-width: 960px) {
-  .VPHero .image-src { max-width: 440px; }
-}
-/* Navy wordmark needs a light plate to stay readable in dark mode. */
-.dark .VPHero .image-src {
-  background: #f7f7f5;
-  border-radius: 16px;
-  padding: 16px 20px;
-  box-sizing: content-box;
-}
+.home-page .hs-cta-btn:hover { background: #fff; }
+.home-page .hs-cta .hs-cta-mail { margin-top: 18px; font-size: 16px; }
+.home-page .hs-cta-mail a { color: #fff; text-decoration: underline; text-underline-offset: 4px; }
+.home-page .hs-cta-btn:focus-visible { outline-color: #fff; }
 
 /* Pricing page: widen the content column so the four plan cards fit in one row. */
 .pricing-page .VPDoc .container,

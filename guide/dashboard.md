@@ -1,3 +1,7 @@
+---
+description: "The Smart ERP dashboard: buckets of tiles, opening screens, dashboard shortcuts and the light or dark theme."
+---
+
 # Dashboard & navigation
 
 The Dashboard is the home screen after login. It shows a tile for every screen you are allowed to open, grouped into buckets.
